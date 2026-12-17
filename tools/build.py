@@ -1,0 +1,77 @@
+#!/usr/bin/env python3
+"""src/*.html(상황판 본문)을 사이트 머리글·바닥글·런타임으로 감싸 kr/, global/ 의 index.html 을 만든다.
+
+    python3 tools/build.py
+"""
+import json, re, pathlib
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+SITE = "사이버 위기 상황판"
+
+PAGES = {
+    "kr": {
+        "title": "국내 개인정보 침해사고 현황",
+        "desc": "2026년 9월 이후 공개된 국내 개인정보 침해사고를 산업·침입 표면·신뢰 위치·기법으로 분류한 상황판",
+        "sources": {"incidents": "data/incidents.csv", "items": "data/items.csv"},
+    },
+    "global": {
+        "title": "해외 사이버 위기 상황판",
+        "desc": "2026년 9월 이후 해외 언론에 공개된 사이버 침해와 IT 장애를 분류한 상황판",
+        "sources": {"incidents": "data/incidents.csv", "items": "data/items.csv",
+                    "logos": "data/logos.csv", "flags": "data/flags.csv"},
+    },
+}
+
+NAV = """<nav class="site-nav" aria-label="사이트">
+  <a class="site-brand" href="{root}">{site}</a>
+  <div class="site-links">
+    <a href="{root}kr/"{kr}>국내 침해사고</a>
+    <a href="{root}global/"{gl}>해외 사이버 위기</a>
+  </div>
+</nav>"""
+
+FOOT = """<footer class="site-foot">
+  <p>공개된 언론 보도와 기관 발표를 바탕으로 정리한 자료입니다. 분류와 수치는 보도 시점 기준이며 정확성이나 완전성을 보장하지 않습니다. 각 사고의 근거는 목록의 출처 링크(원문 기사)를 확인해 주세요.</p>
+  <p>기업명과 로고는 사고 식별 목적으로만 표시하며, 각 권리자에게 귀속됩니다. 데이터는 매일 오전 갱신됩니다.</p>
+</footer>"""
+
+
+def nav(active, root="../"):
+    cur = ' aria-current="page"'
+    return NAV.format(root=root, site=SITE, kr=cur if active == "kr" else "", gl=cur if active == "global" else "")
+
+
+def build(key, cfg):
+    body = (ROOT / "src" / f"{key}.html").read_text(encoding="utf-8")
+    body = re.sub(r"<meta name=['\"]dash-[^>]*>", "", body).strip()
+    html = f"""<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{cfg['title']} · {SITE}</title>
+<meta name="description" content="{cfg['desc']}">
+<meta property="og:title" content="{cfg['title']}">
+<meta property="og:description" content="{cfg['desc']}">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/theme.css">
+<script src="../assets/d3.min.js"></script>
+<script>window.DASH_SOURCES = {json.dumps(cfg['sources'])};</script>
+<script src="../assets/dash-shim.js"></script>
+</head>
+<body>
+{nav(key)}
+<main class="site-main" id="dash-root">
+{body}
+</main>
+{FOOT}
+</body>
+</html>
+"""
+    (ROOT / key / "index.html").write_text(html, encoding="utf-8")
+    print("wrote", key + "/index.html")
+
+
+if __name__ == "__main__":
+    for k, c in PAGES.items():
+        build(k, c)
