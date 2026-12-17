@@ -1,6 +1,9 @@
 date,month,org,industry,surface,trust,method,affected,note,source_url,source_name,added_at
 2026-12-17,2026-12,메이크샵(커넥트웨이브),I13,UNK,T2,UNK,,"쇼핑몰 솔루션 무단 접근, 고객사 대표자·사업자번호·CI 유출",https://www.globale.co.kr/news/articleView.html?idxno=42302,글로벌이코노믹,2026-12-16
 2026-12-17,2026-12,원주시장애인종합복지관,I12,UNK,T0,M5,,"서버 랜섬웨어 감염, 이용자 개인정보 유출 가능성",https://www.nbntv.co.kr/news/articleView.html?idxno=4029173,내외경제TV,2026-12-16
+2026-12-17,2026-12,우리은행,I01,S3,T0,UNK,14175,"제휴 서비스 신청 시스템 AI 활용 해킹, 직원 이름·행번·연락처",https://www.fnnews.com/news/202612171336232133,파이낸셜뉴스,2026-12-17
+2026-12-17,2026-12,SC제일은행,I01,UNK,T0,UNK,236,고객 인터넷뱅킹 이용자번호·입출금 계좌번호 유출,https://www.fnnews.com/news/202612171830192967,파이낸셜뉴스,2026-12-17
+2026-12-17,2026-12,겟스마트,I07,S6,T1,M2,,"클라우드 관리업체 유출 키로 관리자 접근, 교육 회원정보 탈취",https://www.dailysecu.com/news/articleView.html?idxno=210290,데일리시큐,2026-12-17
 2026-12-16,2026-12,골프존클라우드,I13,UNK,T2,UNK,,"서버 비정상 접근, 골프장 고객 이름·연락처·스코어 조회",https://www.nbntv.co.kr/news/articleView.html?idxno=4029169,내외경제TV,2026-12-16
 2026-12-16,2026-12,네슬레코리아,I04,UNK,T1,UNK,,"본사 시스템 무단 접근, 고객·지원자 이름·연락처·주소 유출",https://www.globale.co.kr/news/articleView.html?idxno=42300,글로벌이코노믹,2026-12-16
 2026-12-16,2026-12,스마일게이트,I03,UNK,T0,UNK,6953,"내부 시스템 무단 접근, 이메일·회원번호·당첨자 주소",https://stock.mk.co.kr/news/view/1218328,매일경제,2026-12-16
