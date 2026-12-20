@@ -10,9 +10,9 @@ SITE = "사이버 위기 상황판"
 
 PAGES = {
     "kr": {
-        "title": "국내 개인정보 침해사고 현황",
-        "desc": "2026년 9월 이후 공개된 국내 개인정보 침해사고를 산업·침입 표면·신뢰 위치·기법으로 분류한 상황판",
-        "sources": {"incidents": "data/incidents.csv", "items": "data/items.csv"},
+        "title": "국내 사이버 침해사고 뉴스 상황판",
+        "desc": "2026년 9월 이후 뉴스로 공개된 국내 사이버 침해사고를 매일 모아 산업·침입 표면·신뢰 위치·기법으로 분류한 상황판",
+        "sources": {"incidents": "data/incidents.csv", "items": "data/items.csv", "logos": "data/logos.csv"},
     },
     "global": {
         "title": "해외 사이버 위기 상황판",
@@ -25,7 +25,7 @@ PAGES = {
 NAV = """<nav class="site-nav" aria-label="사이트">
   <a class="site-brand" href="{root}">{site}</a>
   <div class="site-links">
-    <a href="{root}kr/"{kr}>국내 침해사고</a>
+    <a href="{root}kr/"{kr}>국내 사이버 침해사고</a>
     <a href="{root}global/"{gl}>해외 사이버 위기</a>
   </div>
 </nav>"""

@@ -3,21 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>국내 개인정보 침해사고 현황 · 사이버 위기 상황판</title>
-<meta name="description" content="2026년 9월 이후 공개된 국내 개인정보 침해사고를 산업·침입 표면·신뢰 위치·기법으로 분류한 상황판">
-<meta property="og:title" content="국내 개인정보 침해사고 현황">
-<meta property="og:description" content="2026년 9월 이후 공개된 국내 개인정보 침해사고를 산업·침입 표면·신뢰 위치·기법으로 분류한 상황판">
+<title>국내 사이버 침해사고 뉴스 상황판 · 사이버 위기 상황판</title>
+<meta name="description" content="2026년 9월 이후 뉴스로 공개된 국내 사이버 침해사고를 매일 모아 산업·침입 표면·신뢰 위치·기법으로 분류한 상황판">
+<meta property="og:title" content="국내 사이버 침해사고 뉴스 상황판">
+<meta property="og:description" content="2026년 9월 이후 뉴스로 공개된 국내 사이버 침해사고를 매일 모아 산업·침입 표면·신뢰 위치·기법으로 분류한 상황판">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/theme.css">
 <script src="../assets/d3.min.js"></script>
-<script>window.DASH_SOURCES = {"incidents": "data/incidents.csv", "items": "data/items.csv"};</script>
+<script>window.DASH_SOURCES = {"incidents": "data/incidents.csv", "items": "data/items.csv", "logos": "data/logos.csv"};</script>
 <script src="../assets/dash-shim.js"></script>
 </head>
 <body>
 <nav class="site-nav" aria-label="사이트">
   <a class="site-brand" href="../">사이버 위기 상황판</a>
   <div class="site-links">
-    <a href="../kr/" aria-current="page">국내 침해사고</a>
+    <a href="../kr/" aria-current="page">국내 사이버 침해사고</a>
     <a href="../global/">해외 사이버 위기</a>
   </div>
 </nav>
@@ -36,7 +36,7 @@
 .bd-tiles .bd-card{position:relative;overflow:hidden}
 .bd-tiles .bd-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--color-border-line)}
 #kpi-total::before,#kpi-month::before{background:var(--color-bad)}
-#kpi-supply::before{background:var(--color-warning)}
+#kpi-supply::before{background:var(--color-warn)}
 .bd-tiles .bd-v{font-size:calc(var(--cds-font-size-title) * 1.35);letter-spacing:-0.01em}
 .bd-k{text-transform:none;letter-spacing:.02em}
 .bd-h{display:flex;align-items:center;gap:8px}
@@ -47,7 +47,7 @@
 .bd-chart a.bd-orglink:hover text,.bd-chart a.bd-orglink:focus text{fill:var(--color-fg);text-decoration-color:currentColor}
 .bd-delta{font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums;margin-top:var(--cds-gap-xs);color:var(--color-fg-muted)}
 .bd-delta.up{color:var(--color-bad)}
-.bd-delta.down{color:var(--color-good)}
+.bd-delta.down{color:var(--color-ok)}
 .bd-grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:var(--cds-gap-md)}
 .bd-h{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0 0 var(--cds-gap-xs)}
 .bd-cap{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);margin:0 0 var(--cds-gap-md)}
@@ -83,6 +83,23 @@
 a.bd-ticker-item:hover{text-decoration:underline}
 .bd-ticker-item b{font-weight:var(--cds-font-weight-medium)}
 .bd-ticker-item .m{color:var(--color-fg-muted)}
+.bd-spark{display:flex;align-items:flex-end;gap:6px;margin-top:var(--cds-gap-xs);min-height:42px}
+.bd-spark svg{display:block;overflow:visible}
+.bd-spl{font-size:10px;fill:var(--cds-text-secondary)}
+.bd-arrow{font-size:var(--cds-font-size-heading);line-height:1;padding-bottom:12px;cursor:default}
+.bd-arrow.up{color:var(--color-bad)}.bd-arrow.down{color:var(--color-ok)}.bd-arrow.flat{color:var(--color-fg-muted)}
+.bd-daily{min-height:60px}
+.bd-daily-sum{margin:0 0 var(--cds-gap-md);line-height:1.55}
+.bd-daily-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.bd-daily-list li{display:grid;grid-template-columns:auto minmax(120px,220px) 1fr auto;gap:10px;align-items:center;padding:7px 0;border-top:1px solid var(--color-border-line);font-size:var(--cds-font-size-caption)}
+.bd-daily-org{display:inline-flex;align-items:center;gap:6px;font-weight:var(--cds-font-weight-medium);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bd-daily-org img{width:16px;height:16px;border-radius:3px;flex:none;object-fit:contain;background:#fff}
+.bd-daily-org a{color:var(--color-fg)}
+.bd-daily-note{color:var(--color-fg-muted);min-width:0}
+.bd-daily-n{font-variant-numeric:tabular-nums;white-space:nowrap}
+@media (max-width:640px){.bd-daily-list li{grid-template-columns:auto 1fr}.bd-daily-note,.bd-daily-n{grid-column:1 / -1}}
+.bd-tag.c{border-color:var(--color-bad);color:var(--color-bad)}
+#kpi-day::before,#kpi-big::before{background:var(--color-bad)}
 @keyframes bd-tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion: reduce){.bd-ticker-view{overflow-x:auto}.bd-ticker-track.run{animation:none}}
 </style>
@@ -93,16 +110,22 @@ a.bd-ticker-item:hover{text-decoration:underline}
     <div class="bd-ticker-view"><div class="bd-ticker-track" data-draw="tk-items" data-source="ticker"></div></div>
   </section>
   <header id="top">
-    <h1 class="bd-title">국내 개인정보 침해사고 현황</h1>
+    <h1 class="bd-title">국내 사이버 침해사고 뉴스 상황판</h1>
     <p class="bd-lede">2026년 9월 이후 공개된 사고는 <b data-draw="t-total" data-source="kpi" data-field="total" class="dash-skeleton">—</b>건이며, 가장 많은 산업은 <b data-draw="t-topind" data-source="by_industry" data-field="label" data-row="0" class="dash-skeleton">—</b>(<span data-draw="t-topind-n" data-source="by_industry" data-field="n" data-row="0" class="dash-skeleton">—</span>건)입니다. 이 중 다수 고객을 둔 SaaS·클라우드 공급자를 거쳐 번진 1:N 사고(T2·T3)가 <b data-draw="t-supply" data-source="kpi" data-field="supply_share" class="dash-skeleton">—</b>를 차지합니다.</p>
     <p class="bd-sub">최근 데이터 추가일 <span data-draw="t-added" data-source="kpi" data-field="last_added" class="dash-skeleton">—</span> · 매일 뉴스 검색으로 새 사고를 추가합니다.</p>
   </header>
 
+  <section class="bd-card" id="daily">
+    <h2 class="bd-h">오늘의 업데이트</h2>
+    <div class="bd-daily" data-draw="c-daily" data-source="daily"></div>
+  </section>
+
   <section class="bd-tiles" id="kpis">
-    <div class="bd-card" id="kpi-total"><div class="bd-k">누적 사고 (2026.9~)</div><div class="bd-v" data-draw="k-total" data-source="kpi" data-field="total">—</div><div class="bd-delta" data-draw="d-total">—</div><div class="bd-n">공개일 기준 건수</div></div>
-    <div class="bd-card" id="kpi-month"><div class="bd-k">이번 달 사고</div><div class="bd-v" data-draw="k-month" data-source="kpi" data-field="this_month">—</div><div class="bd-delta" data-draw="d-month">—</div><div class="bd-n" data-draw="k-month-n">—</div></div>
-    <div class="bd-card" id="kpi-supply"><div class="bd-k">1:N 공급망 사고 (T2·T3)</div><div class="bd-v" data-draw="k-supply" data-source="kpi" data-field="supply_n">—</div><div class="bd-delta" data-draw="d-supply">—</div><div class="bd-n">전체의 <span data-draw="k-supply-s" data-source="kpi" data-field="supply_share">—</span> · 이번 달 <span data-draw="d-supply-m">—</span></div></div>
-    <div class="bd-card" id="kpi-big"><div class="bd-k">최대 피해 규모 (공개분)</div><div class="bd-v" data-draw="k-big" data-source="kpi" data-field="max_affected">—</div><div class="bd-n" data-draw="k-big-org" data-source="kpi" data-field="max_org">—</div></div>
+    <div class="bd-card" id="kpi-total"><div class="bd-k">누적 사고 (2026.9~)</div><div class="bd-v" data-draw="k-total" data-source="kpi" data-field="total">—</div><div class="bd-spark" data-draw="sp-total"></div><div class="bd-delta" data-draw="d-total">—</div><div class="bd-n">공개일 기준 건수</div></div>
+    <div class="bd-card" id="kpi-day"><div class="bd-k">어제 공개 사고</div><div class="bd-v" data-draw="k-day" data-source="kpi" data-field="day_n">—</div><div class="bd-spark" data-draw="sp-day"></div><div class="bd-delta" data-draw="d-day">—</div><div class="bd-n" data-draw="k-day-n">—</div></div>
+    <div class="bd-card" id="kpi-month"><div class="bd-k">이번 달 사고</div><div class="bd-v" data-draw="k-month" data-source="kpi" data-field="this_month">—</div><div class="bd-spark" data-draw="sp-month"></div><div class="bd-delta" data-draw="d-month">—</div><div class="bd-n" data-draw="k-month-n">—</div></div>
+    <div class="bd-card" id="kpi-supply"><div class="bd-k">1:N 공급망 사고 (T2·T3)</div><div class="bd-v" data-draw="k-supply" data-source="kpi" data-field="supply_n">—</div><div class="bd-spark" data-draw="sp-supply"></div><div class="bd-delta" data-draw="d-supply">—</div><div class="bd-n">전체의 <span data-draw="k-supply-s" data-source="kpi" data-field="supply_share">—</span> · 이번 달 <span data-draw="d-supply-m">—</span></div></div>
+    <div class="bd-card" id="kpi-big"><div class="bd-k">최대 유출 규모 (공개분)</div><div class="bd-v" data-draw="k-big" data-source="kpi" data-field="max_affected">—</div><div class="bd-spark" data-draw="sp-big"></div><div class="bd-n" data-draw="k-big-org" data-source="kpi" data-field="max_org">—</div></div>
   </section>
 
   <section class="bd-card" id="scale">
@@ -251,7 +274,8 @@ window.BD = (function () {
     g.append('text').attr('x', (r) => lw + x(r.n) + 6).attr('y', bh / 2).attr('dy', '0.35em').text((r) => r.n);
   }
 
-  return { TAX, label, fmtN, fmtBig, state, tip, failed, hbar };
+  const okUrl = (u) => typeof u === 'string' && /^https?:\/\//.test(u);
+  return { TAX, label, fmtN, fmtBig, okUrl, state, tip, failed, hbar };
 })();
 
 function bdCount(rows, field) {
@@ -266,7 +290,7 @@ window.bdCount = bdCount;
 <script>
 dash.calc('kpi', {
   title: '핵심 지표',
-  description: '누적·이번 달 건수, 1:N 공급망 비중, 공개된 최대 피해 규모',
+  description: '누적·어제·이번 달 건수, 1:N 공급망 비중, 공개된 최대 유출 규모와 KPI 카드용 월별·일별 추이',
   inputs: ['incidents'],
   fn: (incidents) => {
     const months = incidents.map((r) => r.month).sort();
@@ -276,6 +300,18 @@ dash.calc('kpi', {
     const supply = incidents.filter((r) => r.trust === 'T2' || r.trust === 'T3').length;
     const withAff = incidents.filter((r) => r.affected && !isNaN(Number(r.affected))).sort((a, b) => Number(b.affected) - Number(a.affected));
     const added = incidents.map((r) => r.added_at).filter(Boolean).sort();
+    const kst = (ms) => new Date(ms + 9 * 3600e3).toISOString().slice(0, 10);
+    const kday = kst(Date.now() - 86400e3);
+    const kprev = kst(Date.now() - 2 * 86400e3);
+    const cnt = (f) => incidents.filter(f).length;
+    const sup = (r) => r.trust === 'T2' || r.trust === 'T3';
+    const mlab = (m) => Number(m.slice(5)) + '월';
+    const ser = (f) => months2.map((m) => cnt((r) => r.month === m && f(r)));
+    const mAll = ser(() => true);
+    let run = 0; const mCum = mAll.map((v) => (run += v));
+    const dl = [6, 5, 4, 3, 2, 1, 0].map((i) => kst(Date.now() - (i + 1) * 86400e3));
+    const mMax = months2.map((m) => { const v = incidents.filter((r) => r.month === m && r.affected && !isNaN(Number(r.affected))).map((r) => Number(r.affected)); return v.length ? Math.max(...v) : 0; });
+    const spark = { mlabels: months2.map(mlab), all: mAll, cum: mCum, sup: ser(sup), max: mMax, dlabels: dl.map((d) => Number(d.slice(5, 7)) + '.' + Number(d.slice(8))), days: dl.map((d) => cnt((r) => r.date === d)) };
     return [{
       total: incidents.length,
       this_month: incidents.filter((r) => r.month === cur).length,
@@ -292,7 +328,12 @@ dash.calc('kpi', {
       supply_prev: incidents.filter((r) => r.month < cur && (r.trust === 'T2' || r.trust === 'T3')).length,
       supply_month: incidents.filter((r) => r.month === cur && (r.trust === 'T2' || r.trust === 'T3')).length,
       supply_prev_month: incidents.filter((r) => r.month === prev && (r.trust === 'T2' || r.trust === 'T3')).length,
-      last_date: incidents.map((r) => r.date).filter((d) => d && d.length === 10).sort().pop() || null
+      last_date: incidents.map((r) => r.date).filter((d) => d && d.length === 10).sort().pop() || null,
+      day: kday,
+      day_n: incidents.filter((r) => r.date === kday).length,
+      day_prev_n: incidents.filter((r) => r.date === kprev).length,
+      day_sup: incidents.filter((r) => r.date === kday && (r.trust === 'T2' || r.trust === 'T3')).length,
+      spark: spark
     }];
   }
 });
@@ -307,6 +348,20 @@ dash.calc('ticker', {
     return incidents.filter((r) => r.date && r.date.length === 10 && r.date >= since)
       .sort((a, b) => b.date.localeCompare(a.date))
       .map((r) => ({ added_at: r.added_at, date: r.date, org: r.org, note: r.note || '', affected: r.affected ? Number(r.affected) : null, source_url: r.source_url || '', source_name: r.source_name || '' }));
+  }
+});
+
+dash.calc('daily', {
+  title: '최신 일일 업데이트',
+  description: '가장 최근 추가일(added_at, 한국 날짜)에 들어온 새 사고와, 과거 공개분을 이번에 넣은 소급 등록(비고가 [소급]으로 시작)',
+  inputs: ['incidents'],
+  fn: (incidents) => {
+    const last = incidents.map((r) => r.added_at).filter(Boolean).sort().pop() || '';
+    const isBack = (r) => /^\[소급\]/.test(r.note || '');
+    const pick = (r, kind) => ({ kind, org: r.org, date: r.date, trust: r.trust, affected: r.affected && !isNaN(Number(r.affected)) ? Number(r.affected) : null, note: (r.note || '').replace(/^\[소급\]\s*/, ''), source_url: r.source_url || '', source_name: r.source_name || '', batch: last });
+    const fresh = incidents.filter((r) => r.added_at === last && !isBack(r)).map((r) => pick(r, '신규')).sort((a, b) => (b.affected || 0) - (a.affected || 0) || b.date.localeCompare(a.date));
+    const back = incidents.filter((r) => r.added_at === last && isBack(r)).map((r) => pick(r, '소급 등록')).sort((a, b) => b.date.localeCompare(a.date));
+    return fresh.concat(back);
   }
 });
 
@@ -393,6 +448,77 @@ dash.calc('scale', {
     if (diff > 0) el.classList.add('up'); else if (diff < 0) el.classList.add('down');
   });
   delta('d-total', (k) => [k.total, k.total_prev, '전월 말 대비']);
+  delta('d-day', (k) => [k.day_n, k.day_prev_n, '전일 대비']);
+  simple('k-day', (k) => BD.fmtN(k.day_n));
+  simple('k-day-n', (k) => `${Number(k.day.slice(5, 7))}.${Number(k.day.slice(8))} 공개분 · 1:N 공급망 ${k.day_sup}건 · 그제 ${k.day_prev_n}건`);
+  const spark = (name, get) => dash.draw(name, (el) => {
+    el.replaceChildren();
+    const k = kpi(); if (!k || !k.spark) return;
+    const s = get(k); const vals = s.vals; if (!vals || !vals.length) return;
+    const W = Math.max(60, (el.clientWidth || 160) - 30), H = 30;
+    const svg = d3.select(el).append('svg').attr('width', W).attr('height', H + 12).attr('viewBox', `0 0 ${W} ${H + 12}`).attr('role', 'img').attr('aria-label', s.aria + ': ' + vals.map((v, i) => s.labels[i] + ' ' + s.fmt(v)).join(', '));
+    const x = d3.scaleBand().domain(d3.range(vals.length)).range([0, W]).padding(0.25);
+    const y = d3.scaleLinear().domain([0, d3.max(vals) || 1]).range([H, 2]);
+    const tt = BD.tip(el);
+    svg.selectAll('rect').data(vals).join('rect').attr('x', (v, i) => x(i)).attr('width', x.bandwidth()).attr('y', (v) => y(v)).attr('height', (v) => Math.max(1, H - y(v))).attr('rx', 1)
+      .style('fill', (v, i) => i === vals.length - 1 ? s.color : 'var(--cds-chart-muted)')
+      .on('pointermove', (ev, v) => tt.show(ev, s.labels[vals.indexOf(v)] + ' ' + s.fmt(v))).on('pointerleave', () => tt.hide());
+    svg.append('text').attr('class', 'bd-spl').attr('x', 0).attr('y', H + 11).text(s.labels[0]);
+    svg.append('text').attr('class', 'bd-spl').attr('x', W).attr('y', H + 11).attr('text-anchor', 'end').text(s.labels[vals.length - 1]);
+    const a = vals[vals.length - 1], b = vals.length > 1 ? vals[vals.length - 2] : a;
+    const ar = document.createElement('span');
+    ar.className = 'bd-arrow ' + (a > b ? 'up' : a < b ? 'down' : 'flat');
+    ar.textContent = a > b ? '▲' : a < b ? '▼' : '▶';
+    ar.title = s.labels[vals.length - 1] + (a > b ? ' 증가' : a < b ? ' 감소' : ' 변화 없음') + ' (직전 대비)';
+    ar.setAttribute('aria-label', ar.title);
+    el.appendChild(ar);
+  });
+  const cnum = (v) => BD.fmtN(v) + '건';
+  spark('sp-total', (k) => ({ vals: k.spark.cum, labels: k.spark.mlabels, fmt: cnum, color: 'var(--color-bad)', aria: '월말 누적 건수' }));
+  spark('sp-day', (k) => ({ vals: k.spark.days, labels: k.spark.dlabels, fmt: cnum, color: dash.colors[0], aria: '최근 7일 일별 공개 건수' }));
+  spark('sp-month', (k) => ({ vals: k.spark.all, labels: k.spark.mlabels, fmt: cnum, color: 'var(--color-bad)', aria: '월별 건수' }));
+  spark('sp-supply', (k) => ({ vals: k.spark.sup, labels: k.spark.mlabels, fmt: cnum, color: 'var(--color-warn)', aria: '월별 1:N 공급망 사고 건수' }));
+  spark('sp-big', (k) => ({ vals: k.spark.max, labels: k.spark.mlabels, fmt: (v) => BD.fmtBig(v), color: dash.colors[0], aria: '월별 최대 유출 규모' }));
+  const logoMap = () => { const ld = dash.data('logos'); const LG = {}; if (ld && ld.status === 'ok') (ld.data || []).forEach((l) => { if (l.org && String(l.logo || '').startsWith('data:image/')) LG[l.org] = l.logo; }); return LG; };
+  dash.draw('c-daily', (el) => {
+    const d = dash.data('daily');
+    if (d.status === 'loading') return;
+    if (d.status !== 'ok') return BD.failed(el, d);
+    el.classList.remove('dash-skeleton'); el.replaceChildren();
+    const mk = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+    const rows = d.data;
+    const fresh = rows.filter((r) => r.kind === '신규');
+    const back = rows.filter((r) => r.kind === '소급 등록');
+    const nsup = fresh.filter((r) => r.trust === 'T2' || r.trust === 'T3').length;
+    const big = fresh.find((r) => r.affected);
+    const k = kpi();
+    const batch = rows.length ? rows[0].batch : (k && k.last_added) || '';
+    const fdate = (s) => s ? `${Number(s.slice(5, 7))}월 ${Number(s.slice(8))}일` : '';
+    let sum = `${fdate(batch)} 갱신: 새 사고 ${fresh.length}건(1:N 공급망 ${nsup}건)`;
+    if (big) sum += `, 가장 큰 규모는 ${big.org} ${BD.fmtBig(big.affected)}`;
+    if (back.length) sum += `, 과거 공개분 소급 등록 ${back.length}건`;
+    sum += k ? `. 누적 ${BD.fmtN(k.total)}건입니다.` : '.';
+    el.appendChild(mk('p', 'bd-daily-sum', sum));
+    if (!rows.length) return;
+    const LG = logoMap();
+    const ul = mk('ul', 'bd-daily-list');
+    fresh.slice(0, 10).forEach((r) => {
+      const li = mk('li');
+      const sup = r.trust === 'T2' || r.trust === 'T3';
+      li.appendChild(mk('span', 'bd-tag ' + (sup ? 'hot' : 'c'), sup ? '1:N 공급망' : '침해'));
+      const who = mk('span', 'bd-daily-org');
+      if (LG[r.org]) { const im = document.createElement('img'); im.src = LG[r.org]; im.alt = ''; who.appendChild(im); }
+      if (BD.okUrl(r.source_url)) { const a = mk('a', '', r.org); a.href = r.source_url; a.target = '_blank'; a.rel = 'noopener'; a.title = (r.source_name || '기사') + ' 열기'; who.appendChild(a); }
+      else who.appendChild(document.createTextNode(r.org));
+      li.appendChild(who);
+      li.appendChild(mk('span', 'bd-daily-note', r.note));
+      li.appendChild(mk('span', 'bd-daily-n', r.affected ? BD.fmtBig(r.affected) : ''));
+      ul.appendChild(li);
+    });
+    if (fresh.length) el.appendChild(ul);
+    if (fresh.length > 10) el.appendChild(mk('p', 'bd-cap', `외 ${fresh.length - 10}건은 아래 목록에서 볼 수 있습니다.`));
+    if (back.length) el.appendChild(mk('p', 'bd-cap', '소급 등록(예전에 공개됐지만 이번에 처음 넣은 사고, 오늘의 새 사고가 아님): ' + back.map((r) => `${r.org}(${Number(r.date.slice(5, 7))}.${Number(r.date.slice(8))})`).join(', ')));
+  });
   delta('d-month', (k) => [k.this_month, k.prev_month_n, `전월(${Number(k.prev_month.slice(5))}월) 대비`]);
   delta('d-supply', (k) => [k.supply_n, k.supply_prev, '전월 말 대비']);
   simple('d-supply-m', (k) => `${k.supply_month}건 (전월 ${k.supply_prev_month}건)`);
@@ -499,6 +625,7 @@ dash.calc('scale', {
     const svg = d3.select(el).append('svg').attr('height', H).attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', '개인정보 유출 규모 상위 15개 사고 순위 막대 차트');
     const x = d3.scaleLinear().domain([0, d3.max(rows, (r) => r.affected)]).range([0, W - lw - 64]);
     const sup = (r) => r.trust === 'T2' || r.trust === 'T3';
+    const LG = logoMap();
     const tt = BD.tip(el);
     const g = svg.selectAll('g').data(rows).join('g').attr('transform', (r, i) => `translate(0,${i * (bh + gap)})`)
       .on('pointermove', (ev, r) => tt.show(ev, `${r.rank}위 ${r.org} · ${r.date} · ${BD.label('industry', r.industry)} · ${BD.label('trust', r.trust)}: ${BD.fmtN(r.affected)}`)).on('pointerleave', () => tt.hide());
@@ -507,7 +634,9 @@ dash.calc('scale', {
     g.each(function (r) {
       const host = okUrl(r) ? d3.select(this).append('a').attr('href', r.source_url).attr('target', '_blank').attr('rel', 'noopener').attr('class', 'bd-orglink') : d3.select(this);
       if (okUrl(r)) host.append('title').text(`${r.org} 기사 열기 (${r.source_name || '기사'})`);
-      host.append('text').attr('class', 'lbl').attr('x', lw - 8).attr('y', bh / 2).attr('dy', '0.35em').attr('text-anchor', 'end').text(r.org.length > 13 ? r.org.slice(0, 12) + '…' : r.org);
+      const tx = host.append('text').attr('class', 'lbl').attr('x', lw - 8).attr('y', bh / 2).attr('dy', '0.35em').attr('text-anchor', 'end').text(r.org.length > 13 ? r.org.slice(0, 12) + '…' : r.org);
+      const src = LG[r.org];
+      if (src) { const tw = tx.node().getComputedTextLength() || Math.min(13, r.org.length) * 12; host.append('image').attr('class', 'bd-logo').attr('href', src).attr('x', Math.max(16, lw - 8 - tw - 20)).attr('y', (bh - 16) / 2).attr('width', 16).attr('height', 16).attr('preserveAspectRatio', 'xMidYMid meet'); }
     });
     g.append('rect').attr('x', lw).attr('height', bh).attr('rx', 2).attr('width', (r) => Math.max(2, x(r.affected))).style('fill', (r) => sup(r) ? dash.colors[0] : dash.colors[1]);
     g.append('text').attr('x', (r) => lw + Math.max(2, x(r.affected)) + 6).attr('y', bh / 2).attr('dy', '0.35em').text((r) => BD.fmtBig(r.affected));
