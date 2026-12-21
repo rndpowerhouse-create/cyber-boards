@@ -1,0 +1,36 @@
+cve,published,month,vendor,product,device,domain,score,cvss_ver,severity,kev,note,source_url,source_name,added_at
+CVE-2026-94216,2026-09-21,2026-09,ST Engineering iDirect,iDX·Evo iDX 원격 모뎀(X7),VSAT 모뎀·단말,IT,2.1,4.0,LOW,,,https://nvd.nist.gov/vuln/detail/CVE-2026-94216,NVD,2026-12-21
+CVE-2026-94214,2026-09-21,2026-09,ST Engineering iDirect,iDX·Evo iDX 원격 모뎀(X7),VSAT 모뎀·단말,IT,2.1,4.0,LOW,,,https://nvd.nist.gov/vuln/detail/CVE-2026-94214,NVD,2026-12-21
+CVE-2026-81855,2026-09-15,2026-09,Wärtsilä,FOS-Onboard 5.07.0923.01,선단 운항 관리 SW,IT,9.0,4.0,CRITICAL,,,https://www.cisa.gov/news-events/ics-advisories/icsa-26-258-02,CISA ICS 권고,2026-12-21
+CVE-2026-78225,2026-09-15,2026-09,Wärtsilä,FOS-Onboard 5.07.0923.01,선단 운항 관리 SW,IT,9.0,4.0,CRITICAL,,,https://www.cisa.gov/news-events/ics-advisories/icsa-26-258-02,CISA ICS 권고,2026-12-21
+CVE-2026-38058,2026-09-11,2026-09,ST Engineering iDirect,iQ200 (Evolution iQ·3315·9 시리즈 ≤4.5.2.1),VSAT 모뎀·단말,IT,8.6,4.0,HIGH,,,https://www.cisa.gov/news-events/ics-advisories/icsa-26-183-01,CISA ICS 권고,2026-12-21
+CVE-2026-38056,2026-09-11,2026-09,ST Engineering iDirect,iQ200 (Evolution iQ·3315·9 시리즈 ≤4.5.2.1),VSAT 모뎀·단말,IT,9.4,4.0,CRITICAL,,,https://www.cisa.gov/news-events/ics-advisories/icsa-26-183-01,CISA ICS 권고,2026-12-21
+CVE-2026-83772,2026-09-01,2026-09,Cobham SATCOM (SAILOR),SAILOR VSAT ACU (CNA 표기 VSAT7090),VSAT 안테나 제어,IT,8.6,4.0,HIGH,,"벤더 미확인, 공개 익스플로잇 있음",https://nvd.nist.gov/vuln/detail/CVE-2026-83772,NVD,2026-12-21
+CVE-2026-15203,2026-08-26,2026-08,Danfoss,iC7-Marine·iC7-Automation SP·iC7-Hybrid,추진 드라이브,OT,9.3,4.0,CRITICAL,,,https://nvd.nist.gov/vuln/detail/CVE-2026-15203,NVD,2026-12-21
+CVE-2026-67578,2026-08-25,2026-08,Furuno,FA-50 Class B AIS 트랜스폰더,AIS,OT,7.5,3.1,HIGH,,,https://www.cisa.gov/news-events/ics-advisories/icsa-26-237-07,CISA ICS 권고,2026-12-21
+CVE-2026-59769,2026-08-25,2026-08,Furuno,FA-50 Class B AIS 트랜스폰더,AIS,OT,9.1,3.1,CRITICAL,,,https://www.cisa.gov/news-events/ics-advisories/icsa-26-237-07,CISA ICS 권고,2026-12-21
+CVE-2026-19918,2026-08-16,2026-08,SpaceX Starlink,Starlink Router Gen 3,위성 인터넷 라우터,IT,2.1,4.0,LOW,,,https://nvd.nist.gov/vuln/detail/CVE-2026-19918,NVD,2026-12-21
+CVE-2026-38059,2026-07-10,2026-07,ST Engineering iDirect,iQ200 (Evolution iQ·3315·9 시리즈 ≤4.5.2.1),VSAT 모뎀·단말,IT,8.7,4.0,HIGH,,,https://www.cisa.gov/news-events/ics-advisories/icsa-26-183-01,CISA ICS 권고,2026-12-21
+CVE-2026-38057,2026-07-10,2026-07,ST Engineering iDirect,iQ200 (Evolution iQ·3315·9 시리즈 ≤4.5.2.1),VSAT 모뎀·단말,IT,7.0,4.0,HIGH,,,https://www.cisa.gov/news-events/ics-advisories/icsa-26-183-01,CISA ICS 권고,2026-12-21
+CVE-2026-58459,2026-07-09,2026-07,오픈소스 프로젝트,gpsd,GNSS 수신 데몬,OT,8.4,4.0,HIGH,,,https://nvd.nist.gov/vuln/detail/CVE-2026-58459,NVD,2026-12-21
+CVE-2026-56790,2026-06-25,2026-06,오픈소스 프로젝트,CANBoat ≤6.22,NMEA 2000 디코더,OT,7.0,4.0,HIGH,,,https://nvd.nist.gov/vuln/detail/CVE-2026-56790,NVD,2026-12-21
+CVE-2026-56770,2026-06-25,2026-06,오픈소스 프로젝트,libais ≤0.15,AIS 디코더,OT,8.7,4.0,HIGH,,,https://nvd.nist.gov/vuln/detail/CVE-2026-56770,NVD,2026-12-21
+CVE-2025-56814,2026-06-15,2026-06,오픈소스 프로젝트,OpenCPN 5.12.0 (Launcher 플러그인),전자해도 플로터,OT,7.8,3.1,HIGH,,,https://nvd.nist.gov/vuln/detail/CVE-2025-56814,NVD,2026-12-21
+CVE-2026-21404,2026-06-04,2026-06,NAVTOR,NavBox ≤4.16.1.20,해도·항해 데이터 게이트웨이,IT,5.8,4.0,MEDIUM,,,https://www.cisa.gov/news-events/ics-advisories/icsa-26-155-01,CISA ICS 권고,2026-12-21
+CVE-2026-44611,2026-05-29,2026-05,Danelec,MacGregor VDR G4e <V5.250,항해기록장치(VDR),OT,5.9,4.0,MEDIUM,,,https://www.cisa.gov/news-events/ics-advisories/icsa-26-148-01,CISA ICS 권고,2026-12-21
+CVE-2026-42951,2026-05-29,2026-05,Danelec,MacGregor VDR G4e <V5.250,항해기록장치(VDR),OT,5.9,4.0,MEDIUM,,,https://www.cisa.gov/news-events/ics-advisories/icsa-26-148-01,CISA ICS 권고,2026-12-21
+CVE-2026-42941,2026-05-29,2026-05,Danelec,MacGregor VDR G4e <V5.250,항해기록장치(VDR),OT,8.7,4.0,HIGH,,,https://www.cisa.gov/news-events/ics-advisories/icsa-26-148-01,CISA ICS 권고,2026-12-21
+CVE-2026-42929,2026-05-29,2026-05,Danelec,MacGregor VDR G4e <V5.250,항해기록장치(VDR),OT,8.7,4.0,HIGH,,,https://www.cisa.gov/news-events/ics-advisories/icsa-26-148-01,CISA ICS 권고,2026-12-21
+CVE-2026-40425,2026-05-29,2026-05,Danelec,MacGregor VDR G4e <V5.250,항해기록장치(VDR),OT,6.9,4.0,MEDIUM,,,https://www.cisa.gov/news-events/ics-advisories/icsa-26-148-01,CISA ICS 권고,2026-12-21
+CVE-2025-27853,2026-05-13,2026-05,Garmin (EmpirBus),EmpirBus WDU v1 1.4.6·v2 5.0,선내 전력 스위칭 표시장치,OT,7.3,3.1,HIGH,,,https://nvd.nist.gov/vuln/detail/CVE-2025-27853,NVD,2026-12-21
+CVE-2025-27852,2026-05-13,2026-05,Garmin (EmpirBus),EmpirBus WDU v1 1.4.6·v2 5.0,선내 전력 스위칭 표시장치,OT,5.0,3.1,MEDIUM,,,https://nvd.nist.gov/vuln/detail/CVE-2025-27852,NVD,2026-12-21
+CVE-2025-27851,2026-05-13,2026-05,Garmin (EmpirBus),EmpirBus WDU v1 1.4.6·v2 5.0,선내 전력 스위칭 표시장치,OT,9.3,3.1,CRITICAL,,,https://nvd.nist.gov/vuln/detail/CVE-2025-27851,NVD,2026-12-21
+CVE-2025-27850,2026-05-13,2026-05,Garmin (EmpirBus),EmpirBus WDU v1 1.4.6·v2 5.0,선내 전력 스위칭 표시장치,OT,7.5,3.1,HIGH,,,https://nvd.nist.gov/vuln/detail/CVE-2025-27850,NVD,2026-12-21
+CVE-2026-29974,2026-05-08,2026-05,오픈소스 프로젝트,minmea 0.3.0,NMEA 0183 파서,OT,7.5,3.1,HIGH,,,https://nvd.nist.gov/vuln/detail/CVE-2026-29974,NVD,2026-12-21
+CVE-2026-2754,2026-03-06,2026-03,NAVTOR,NavBox 4.12.0.3,해도·항해 데이터 게이트웨이,IT,7.5,3.1,HIGH,,,https://nvd.nist.gov/vuln/detail/CVE-2026-2754,NVD,2026-12-21
+CVE-2026-2753,2026-03-06,2026-03,NAVTOR,NavBox 4.12.0.3,해도·항해 데이터 게이트웨이,IT,7.5,3.1,HIGH,,,https://nvd.nist.gov/vuln/detail/CVE-2026-2753,NVD,2026-12-21
+CVE-2026-2752,2026-03-06,2026-03,NAVTOR,NavBox 4.12.0.3,해도·항해 데이터 게이트웨이,IT,5.3,3.1,MEDIUM,,,https://nvd.nist.gov/vuln/detail/CVE-2026-2752,NVD,2026-12-21
+CVE-2026-2250,2026-02-11,2026-02,METIS Cyberspace Technology,WIC·DFS (oscore ≤2.1.234-r18),기관·운항 데이터 수집장치,OT,7.5,3.1,HIGH,,,https://nvd.nist.gov/vuln/detail/CVE-2026-2250,NVD,2026-12-21
+CVE-2026-2249,2026-02-11,2026-02,METIS Cyberspace Technology,WIC·DFS (oscore ≤2.1.234-r18),기관·운항 데이터 수집장치,OT,9.8,3.1,CRITICAL,,,https://nvd.nist.gov/vuln/detail/CVE-2026-2249,NVD,2026-12-21
+CVE-2026-2248,2026-02-11,2026-02,METIS Cyberspace Technology,WIC·DFS (oscore ≤2.1.234-r18),기관·운항 데이터 수집장치,OT,9.8,3.1,CRITICAL,,,https://nvd.nist.gov/vuln/detail/CVE-2026-2248,NVD,2026-12-21
+CVE-2025-67268,2026-01-02,2026-01,오픈소스 프로젝트,gpsd,GNSS 수신 데몬,OT,9.8,3.1,CRITICAL,,,https://nvd.nist.gov/vuln/detail/CVE-2025-67268,NVD,2026-12-21
