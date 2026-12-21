@@ -121,7 +121,7 @@ a.bd-ticker-item:hover{text-decoration:underline}
   </section>
 
   <section class="bd-tiles" id="kpis">
-    <div class="bd-card" id="kpi-total"><div class="bd-k">누적 사고 (2026.9~)</div><div class="bd-v" data-draw="k-total" data-source="kpi" data-field="total">—</div><div class="bd-spark" data-draw="sp-total"></div><div class="bd-delta" data-draw="d-total">—</div><div class="bd-n">공개일 기준 건수</div></div>
+    <div class="bd-card" id="kpi-total"><div class="bd-k">누적 사고 (2026.9~)</div><div class="bd-v" data-draw="k-total" data-source="kpi" data-field="total">—</div><div class="bd-spark" data-draw="sp-total"></div><div class="bd-delta" data-draw="d-total">—</div><div class="bd-n">공개일 기준 건수 · 막대는 월별 사고 건수</div></div>
     <div class="bd-card" id="kpi-day"><div class="bd-k">어제 공개 사고</div><div class="bd-v" data-draw="k-day" data-source="kpi" data-field="day_n">—</div><div class="bd-spark" data-draw="sp-day"></div><div class="bd-delta" data-draw="d-day">—</div><div class="bd-n" data-draw="k-day-n">—</div></div>
     <div class="bd-card" id="kpi-month"><div class="bd-k">이번 달 사고</div><div class="bd-v" data-draw="k-month" data-source="kpi" data-field="this_month">—</div><div class="bd-spark" data-draw="sp-month"></div><div class="bd-delta" data-draw="d-month">—</div><div class="bd-n" data-draw="k-month-n">—</div></div>
     <div class="bd-card" id="kpi-supply"><div class="bd-k">1:N 공급망 사고 (T2·T3)</div><div class="bd-v" data-draw="k-supply" data-source="kpi" data-field="supply_n">—</div><div class="bd-spark" data-draw="sp-supply"></div><div class="bd-delta" data-draw="d-supply">—</div><div class="bd-n">전체의 <span data-draw="k-supply-s" data-source="kpi" data-field="supply_share">—</span> · 이번 달 <span data-draw="d-supply-m">—</span></div></div>
@@ -474,7 +474,7 @@ dash.calc('scale', {
     el.appendChild(ar);
   });
   const cnum = (v) => BD.fmtN(v) + '건';
-  spark('sp-total', (k) => ({ vals: k.spark.cum, labels: k.spark.mlabels, fmt: cnum, color: 'var(--color-bad)', aria: '월말 누적 건수' }));
+  spark('sp-total', (k) => ({ vals: k.spark.all, labels: k.spark.mlabels, fmt: cnum, color: 'var(--color-bad)', aria: '월별 사고 건수' }));
   spark('sp-day', (k) => ({ vals: k.spark.days, labels: k.spark.dlabels, fmt: cnum, color: dash.colors[0], aria: '최근 7일 일별 공개 건수' }));
   spark('sp-month', (k) => ({ vals: k.spark.all, labels: k.spark.mlabels, fmt: cnum, color: 'var(--color-bad)', aria: '월별 건수' }));
   spark('sp-supply', (k) => ({ vals: k.spark.sup, labels: k.spark.mlabels, fmt: cnum, color: 'var(--color-warn)', aria: '월별 1:N 공급망 사고 건수' }));
