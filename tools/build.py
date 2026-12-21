@@ -3,7 +3,7 @@
 
     python3 tools/build.py
 """
-import json, re, pathlib
+import json, re, pathlib, hashlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "사이버 위기 뉴스 상황판"
@@ -75,6 +75,13 @@ def build(key, cfg):
 </body>
 </html>
 """
+    # 브라우저·Pages 캐시(10분)가 옛 JS를 쓰지 않도록 스크립트·CSS 주소에 내용 해시를 붙인다
+    def _v(m):
+        f = (ROOT / key / m.group(2)).resolve()
+        if not f.is_file():
+            return m.group(0)
+        return f'{m.group(1)}="{m.group(2)}?v={hashlib.md5(f.read_bytes()).hexdigest()[:8]}"'
+    html = re.sub(r'(src|href)="((?:\.\./)?[\w/.-]+\.(?:js|css))"', _v, html)
     (ROOT / key / "index.html").write_text(html, encoding="utf-8")
     print("wrote", key + "/index.html")
 
