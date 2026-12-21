@@ -1,4 +1,14 @@
 date,month,org,industry,surface,trust,method,affected,note,source_url,source_name,added_at
+2026-12-22,2026-12,호스팅케이알(메가존),I13,S1,T2,UNK,,도메인 소유자 변경 신청 고객 이름·이메일·도메인 유출,https://www.dailysecu.com/news/articleView.html?idxno=210411,데일리시큐,2026-12-22
+2026-12-21,2026-12,H&M코리아,I04,S5,T1,UNK,,"외부 반품 서비스 업체 해킹, 고객 이름·연락처·주소·주문정보 유출",https://www.nbntv.co.kr/news/articleView.html?idxno=4029467,내외경제TV,2026-12-22
+2026-12-21,2026-12,엘리가오더(에스큐아이소프트),I13,S5,T2,M2,,"관리자 계정 무단 생성·키오스크 원격 접속, 고객사 임직원·결제 정보 유출",https://www.nbntv.co.kr/news/articleView.html?idxno=4029465,내외경제TV,2026-12-22
+2026-12-21,2026-12,한경닷컴,I12,S5,T0,M2,,"탈취한 관리자 계정으로 통합회원 시스템 접근, 회원 ID·이메일 유출",https://zdnet.co.kr/view/?no=20261221141524,지디넷코리아,2026-12-22
+2026-12-21,2026-12,전북특별자치도(공공기관 업무시스템),I08,S11,T1,UNK,500,"카카오클라우드 기반 공공기관 9곳 업무시스템 무단 접근, 사용자 연락처·ID 조회",https://www.nocutnews.co.kr/news/6625070,노컷뉴스,2026-12-22
+2026-12-21,2026-12,크릭앤리버엔터테인먼트,I12,UNK,T0,UNK,,"해외 IP 무단 접근, 평문 주민번호·비밀번호·이력서 정보 유출",https://www.itdaily.kr/news/articleView.html?idxno=243838,아이티데일리,2026-12-22
+2026-12-21,2026-12,마통(엘에스이노베이션),I03,UNK,T0,UNK,,"마사지·에스테틱 예약 앱 외부 무단 접근, 회원 ID·전화번호 유출 가능",https://www.thepublic.kr/news/articleView.html?idxno=332407,더퍼블릭,2026-12-22
+2026-12-21,2026-12,턴잇인(고려대),I07,S5,T2,UNK,981,"논문 표절 검사 서비스 해킹, 고려대 학생 이름·이메일 유출",https://www.edaily.co.kr/News/Read?newsId=02361606645680816&mediaCodeNo=257,이데일리,2026-12-22
+2026-12-21,2026-12,비트윈(디엘티파트너스),I03,S6,T0,UNK,,"데이터 저장소 무단 접근, 일부 이용자 계정 상태·구매 내역 노출",https://www.nbntv.co.kr/news/articleView.html?idxno=4029416,내외경제TV,2026-12-22
+2026-12-21,2026-12,투어비스(타이드스퀘어),I09,S1,T0,M1,,"로그인 검증 우회 취약점 악용, 고객 이름·연락처·이메일 조회",https://www.boannews.com/news/articleView.html?idxno=148132,보안뉴스,2026-12-22
 2026-12-20,2026-12,한국산업인력공단(NCS·직무능력은행),I08,S1,T0,M3,80839,"NCS 누리집 인증 우회 접근, 회원 이름·연락처·주소 등 유출",https://news.jkn.co.kr/post/1181296,뉴스저널리즘,2026-12-21
 2026-12-20,2026-12,제주신화월드,I09,S1,T0,UNK,,"예약 시스템 무단 접근, 일부 고객 이름·연락처·예약 내역 유출 가능",https://leakdex.co.kr/incident/84350351-2f07-4381-b9aa-4f1641d50a66/,leakdex(글로벌이코노믹 인용),2026-12-21
 2026-12-20,2026-12,HD현대건설기계,I05,S4,T1,M3,9503,"계열사 MDM 서버 파일 업로드 취약점 경유 내부 시스템 침입(2024.3), 임직원·협력사 정보",https://theviewers.co.kr/View.aspx?No=4359591,뷰어스,2026-12-21
@@ -12,6 +22,7 @@ date,month,org,industry,surface,trust,method,affected,note,source_url,source_nam
 2026-12-19,2026-12,싸토리우스코리아바이오텍,I06,UNK,T0,UNK,,"외부 무단 접근, 거래처 담당자 이름·연락처·소속 유출 가능",https://www.nbntv.co.kr/news/articleView.html?idxno=4029387,내외경제TV,2026-12-21
 2026-12-19,2026-12,인천공항시설관리(위탁 ERP),I09,S5,T2,UNK,,"위탁 ERP 침투로 직원 정보 유출 가능, 한 달 새 두 번째",https://www.nbntv.co.kr/news/articleView.html?idxno=4029378,내외경제TV,2026-12-21
 2026-12-19,2026-12,교보문고(학회·학술지 홈페이지 서비스),I13,S5,T2,UNK,,"학회 홈페이지 위탁 서비스 회원 DB 침해, 학회·연구소 42곳 ID·비밀번호 유출",https://www.nbntv.co.kr/news/articleView.html?idxno=4029391,내외경제TV,2026-12-21
+2026-12-19,2026-12,H1클럽(호반써밋),I11,S1,T0,UNK,,"회원제 골프장 홈페이지 무단 접근, 일부 고객 주민번호·연락처·주소 유출",https://www.etnews.com/20261219000064,전자신문,2026-12-22
 2026-12-18,2026-12,모비릭스,I03,S6,T0,M2,,"외부 무단 접근으로 직원 이름·이메일, 게임 이용자 식별자 유출(유출 접근키 확인)",https://www.dailysecu.com/news/articleView.html?idxno=210334,데일리시큐,2026-12-18
 2026-12-18,2026-12,닷즈(GBUTS),I03,S2,T0,M1,,"OTT 계정공유 서비스 크리덴셜 스터핑 의심, 연락처·계좌·일부 주민번호 등",https://www.nbntv.co.kr/news/articleView.html?idxno=4029286,내외경제TV,2026-12-18
 2026-12-18,2026-12,유원대학교,I07,S1,T0,M3,19,"학습관리시스템(LMS) 취약점 악용, 학번·이름·전화번호 조회",https://www.nbntv.co.kr/news/articleView.html?idxno=4029383,내외경제TV,2026-12-19
@@ -31,6 +42,8 @@ date,month,org,industry,surface,trust,method,affected,note,source_url,source_nam
 2026-12-17,2026-12,LG화학,I05,S4,T2,UNK,,"직원 포털 계정 ID 유출 정황 신고, LG CNS 관리 클라우드PC 침입 연관 조사 중",https://www.newsspace.kr/news/article.html?no=17469,뉴스스페이스,2026-12-18
 2026-12-17,2026-12,레디몰(탑커머스),I04,UNK,T0,UNK,,"외부 무단 접근으로 시스템 파일 다운로드, 회원정보 유출 가능",https://www.nbntv.co.kr/news/articleView.html?idxno=4029282,내외경제TV,2026-12-19
 2026-12-17,2026-12,콴다(매스프레소),I07,S1,T0,M4,9490,"외부 노출된 내부 도구·권한 결함 악용, 학생 연락처·AI 튜터 대화 조회",https://www.vegannews.co.kr/news/article.html?no=424171,비건뉴스,2026-12-19
+2026-12-17,2026-12,슈퍼비(님블바이츠),I03,S2,T0,UNK,,"[소급] 게임 서버 외부 공격, 이용자 계정·결제·채팅 정보 유출",https://www.dailysecu.com/news/articleView.html?idxno=210376,데일리시큐,2026-12-22
+2026-12-17,2026-12,팬박스,I03,S1,T0,M3,,"[소급] 상품 검색 취약점으로 관리자 계정 탈취, 전 회원 정보·관리자 평문 비번",https://www.dailysecu.com/news/articleView.html?idxno=210378,데일리시큐,2026-12-22
 2026-12-16,2026-12,골프존클라우드,I13,UNK,T2,UNK,,"서버 비정상 접근, 골프장 고객 이름·연락처·스코어 조회",https://www.nbntv.co.kr/news/articleView.html?idxno=4029169,내외경제TV,2026-12-16
 2026-12-16,2026-12,네슬레코리아,I04,UNK,T1,UNK,,"본사 시스템 무단 접근, 고객·지원자 이름·연락처·주소 유출",https://www.globale.co.kr/news/articleView.html?idxno=42300,글로벌이코노믹,2026-12-16
 2026-12-16,2026-12,스마일게이트,I03,UNK,T0,UNK,6953,"내부 시스템 무단 접근, 이메일·회원번호·당첨자 주소",https://stock.mk.co.kr/news/view/1218328,매일경제,2026-12-16
@@ -65,10 +78,11 @@ date,month,org,industry,surface,trust,method,affected,note,source_url,source_nam
 2026-12-11,2026-12,강남언니(7월 유출),I06,S2,T0,M1,1720000,"7월 상담 API 유출 뒤늦게 확인, 시술정보·상담 사진",https://zdnet.co.kr/view/?no=20261211152453,ZDNet Korea,2026-12-12
 2026-12-10,2026-12,롯데온,I03,S2,T0,M1,7140000,"비정상 시스템 호출로 불법 로그인, CI·환불계좌·공동현관 비번 등",https://boannews.com/news/articleView.html?idxno=147917,보안뉴스,2026-12-10
 2026-12-10,2026-12,코웨이,I04,S3,T0,UNK,78000,"코디용 모바일 주문 서비스 외부 접근, 이름·연락처·주문정보",https://www.fnnews.com/news/202612101543020656,파이낸셜뉴스,2026-12-10
-2026-12-10,2026-12,인크로스(T딜),I03,S11,T3,UNK,,"NHN클라우드 판교 DC 비인가 명령·반출, 포인트 식별값 유출",https://zdnet.co.kr/view/?no=20261210094116,ZDNet Korea,2026-12-10
+2026-12-10,2026-12,인크로스(T딜),I03,S11,T3,UNK,120000,"NHN클라우드 판교 DC 비인가 명령·반출, 포인트 식별값 유출",https://zdnet.co.kr/view/?no=20261210094116,ZDNet Korea,2026-12-10
 2026-12-10,2026-12,법원행정처(사법정보공개포털),I08,S1,T0,M1,29,"우회 경로로 비공개 판결문 21건 열람, 29명 실명 노출",https://www.boannews.com/news/articleView.html?idxno=147918,보안뉴스,2026-12-10
 2026-12-10,2026-12,숭실대학교,I07,S11,T3,UNK,31718,"이용 클라우드 인프라 공격으로 학사 서버 데이터 반출, 이름·학번·연락처",https://www.nbntv.co.kr/news/articleView.html?idxno=4028776,내외경제TV,2026-12-10
 2026-12-10,2026-12,관악경찰서,I08,UNK,T0,M6,,수사관이 사기 피의자에게 계좌 거래내역 원본 전달 의혹,https://www.news1.kr/society/incident-accident/6383222,뉴스1,2026-12-10
+2026-12-10,2026-12,탈잉,I07,S6,T2,UNK,101,[소급] 분석 SaaS 믹스패널 침해로 회원 이름·연락처·이메일 유출,https://www.dailysecu.com/news/articleView.html?idxno=210375,데일리시큐,2026-12-22
 2026-12-09,2026-12,현대엘리베이터,I05,S4,T0,M2,,"직원 계정 탈취로 전산망 침입, 거래처·임직원 정보 유출",https://www.ceojhn.com/news/articleView.html?idxno=11370,CEO저널,2026-12-10
 2026-12-09,2026-12,서울과학기술대,I07,S4,T0,UNK,996,교직원용 시스템 해킹으로 학생 996명 정보 유출,https://news.tf.co.kr/read/life/2399125.htm,더팩트,2026-12-10
 2026-12-09,2026-12,링크(LYNK),I03,UNK,T0,M3,,해킹으로 가맹점 정보와 회원 결제·방문 정보 유출,https://www.dailysecu.com/news/articleView.html?idxno=210096,데일리시큐,2026-12-10
