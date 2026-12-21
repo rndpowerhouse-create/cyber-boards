@@ -1,5 +1,5 @@
 """[선박판] 새 사고 행(JSON 배열)을 maritime incidents.csv에 중복 없이 추가한다.
-선박판 컬럼: industry 대신 vessel_type(V01~V10), 추가 sea_area(해역·항만, 육상만이면 빈칸)·vessel_name·imo(특정 선박만).
+선박판 컬럼: industry 대신 vessel_type(V01~V10), 추가 sea_area(해역·항만, 육상만이면 빈칸)·sea_lon·sea_lat(해역 대표 좌표, 경도·위도 소수 2자리)·vessel_name·imo(특정 선박만).
 GNSS 교란 행: org는 "GNSS 교란: 해역명", surface S7(AIS는 S8), method M8, crisis_type G, affected는 원문의 영향 선박 수.
 사용: python3 -I append_incidents.py new.json [incidents.csv]
 JSON 행 필드: date, org, vessel_type, sea_area, vessel_name, imo, surface, trust, method, affected, note, source_url, source_name, crisis_type(C/G), country(ISO2), duration_h,
@@ -12,7 +12,7 @@ status_at은 스크립트가 채운다(장애 상태가 처음 기록되거나 �
 중복 판정: 조직명 정규화(공백·괄호·㈜·주식회사 제거) 일치 + 공개일 7일 이내, 또는 source_url 일치.
 중복이면 기존 행의 빈 affected·duration_h·source·outage_start만 채우고, outage_status·outage_end는 새 값이 있으면 덮어쓴다(진행중→복구 갱신용)."""
 import csv, json, re, sys, datetime as dt
-COLS=['date','month','org','vessel_type','surface','trust','method','affected','note','source_url','source_name','added_at','crisis_type','country','sea_area','vessel_name','imo','duration_h','outage_start','outage_end','outage_status','outage_service','outage_scope','status_at','followup_at','entry_type']
+COLS=['date','month','org','vessel_type','surface','trust','method','affected','note','source_url','source_name','added_at','crisis_type','country','sea_area','sea_lon','sea_lat','vessel_name','imo','duration_h','outage_start','outage_end','outage_status','outage_service','outage_scope','status_at','followup_at','entry_type']
 new_path=sys.argv[1]; path=sys.argv[2] if len(sys.argv)>2 else '/mnt/project-files/maritime/incidents.csv'
 norm=lambda s: re.sub(r'\(.*?\)|㈜|주식회사|\s','',s or '').lower()
 def d(s):
@@ -31,7 +31,7 @@ for n in json.load(open(new_path,encoding='utf-8')):
             hit=r; break
     if hit:
         ch=False
-        for k in ('affected','duration_h','source_url','source_name','outage_start','sea_area','vessel_name','imo'):
+        for k in ('affected','duration_h','source_url','source_name','outage_start','sea_area','sea_lon','sea_lat','vessel_name','imo'):
             if not hit.get(k) and n[k]: hit[k]=n[k]; ch=True
         if n['outage_status'] and hit.get('outage_status')!=n['outage_status']: hit['status_at']=today
         for k in ('outage_status','outage_end','outage_service','outage_scope'):
