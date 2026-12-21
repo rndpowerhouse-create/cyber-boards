@@ -6,7 +6,7 @@
 import json, re, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SITE = "사이버 위기 상황판"
+SITE = "사이버 위기 뉴스 상황판"
 
 PAGES = {
     "kr": {
@@ -15,7 +15,7 @@ PAGES = {
         "sources": {"incidents": "data/incidents.csv", "items": "data/items.csv", "logos": "data/logos.csv"},
     },
     "global": {
-        "title": "해외 사이버 위기 상황판",
+        "title": "해외 사이버 위기 뉴스 상황판",
         "desc": "2026년 9월 이후 해외 언론에 공개된 사이버 침해와 IT 장애를 분류한 상황판",
         "sources": {"incidents": "data/incidents.csv", "items": "data/items.csv",
                     "logos": "data/logos.csv", "flags": "data/flags.csv"},
@@ -25,8 +25,8 @@ PAGES = {
 NAV = """<nav class="site-nav" aria-label="사이트">
   <a class="site-brand" href="{root}">{site}</a>
   <div class="site-links">
-    <a href="{root}kr/"{kr}>국내 사이버 침해사고</a>
-    <a href="{root}global/"{gl}>해외 사이버 위기</a>
+    <a href="{root}kr/"{kr}>국내 사이버 침해사고 뉴스 상황판</a>
+    <a href="{root}global/"{gl}>해외 사이버 위기 뉴스 상황판</a>
   </div>
 </nav>"""
 
