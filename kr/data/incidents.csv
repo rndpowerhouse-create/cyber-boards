@@ -1,17 +1,17 @@
 date,month,org,industry,surface,trust,method,affected,note,source_url,source_name,added_at
-2026-12-20,2026-12,한국산업인력공단(NCS·직무능력은행),I08,S1,T0,M3,80839,"NCS 누리집 인증 우회 접근, 회원 이름·연락처·주소 등 유출",https://news.jkn.co.kr/post/1181296,뉴스저널리즘,2026-12-20
-2026-12-20,2026-12,제주신화월드,I09,S1,T0,UNK,,"예약 시스템 무단 접근, 일부 고객 이름·연락처·예약 내역 유출 가능",https://leakdex.co.kr/incident/84350351-2f07-4381-b9aa-4f1641d50a66/,leakdex(글로벌이코노믹 인용),2026-12-20
-2026-12-20,2026-12,HD현대건설기계,I05,S4,T1,M3,9503,"계열사 MDM 서버 파일 업로드 취약점 경유 내부 시스템 침입(2024.3), 임직원·협력사 정보",https://theviewers.co.kr/View.aspx?No=4359591,뷰어스,2026-12-20
+2026-12-20,2026-12,한국산업인력공단(NCS·직무능력은행),I08,S1,T0,M3,80839,"NCS 누리집 인증 우회 접근, 회원 이름·연락처·주소 등 유출",https://news.jkn.co.kr/post/1181296,뉴스저널리즘,2026-12-21
+2026-12-20,2026-12,제주신화월드,I09,S1,T0,UNK,,"예약 시스템 무단 접근, 일부 고객 이름·연락처·예약 내역 유출 가능",https://leakdex.co.kr/incident/84350351-2f07-4381-b9aa-4f1641d50a66/,leakdex(글로벌이코노믹 인용),2026-12-21
+2026-12-20,2026-12,HD현대건설기계,I05,S4,T1,M3,9503,"계열사 MDM 서버 파일 업로드 취약점 경유 내부 시스템 침입(2024.3), 임직원·협력사 정보",https://theviewers.co.kr/View.aspx?No=4359591,뷰어스,2026-12-21
 2026-12-19,2026-12,한국수자원공사,I10,S1,T0,UNK,16602,"인사·전자조달·지방상수도 3개 시스템 유출, 일부 주민번호 포함",https://www.nbntv.co.kr/news/articleView.html?idxno=4029384,내외경제TV,2026-12-19
 2026-12-19,2026-12,웹젠(뮤 모나크),I03,S6,T1,UNK,,"협력사 운영관리 서버 불법 접근 의심, 일부 이용자 게임 계정·구매 내역",https://www.nbntv.co.kr/news/articleView.html?idxno=4029385,내외경제TV,2026-12-19
 2026-12-19,2026-12,명지병원,I06,S2,T0,UNK,,모바일 프로그램 통해 일부 환자 검사 목록·예약 시간 유출,https://www.nbntv.co.kr/news/articleView.html?idxno=4029379,내외경제TV,2026-12-19
 2026-12-19,2026-12,핏타민(킥더허들),I04,S1,T0,M2,,"관리자 계정·취약점 악용, 회원정보·카드번호 16자리·약사 상담 유출",https://www.nbntv.co.kr/news/articleView.html?idxno=4029381,내외경제TV,2026-12-19
 2026-12-19,2026-12,농협몰(농협경제지주),I04,UNK,T0,UNK,,"외부 불법 접근, 일부 고객 암호화 카드·계좌·연락처 정보 유출",https://www.nbntv.co.kr/news/articleView.html?idxno=4029380,내외경제TV,2026-12-19
-2026-12-19,2026-12,노는법(바바그라운드),I03,S6,T0,M2,,"관리자 계정 탈취로 운영서버 접근, 회원·예약자 정보와 일부 주민번호 유출",https://www.globale.co.kr/news/articleView.html?idxno=42369,글로벌이코노믹,2026-12-20
-2026-12-19,2026-12,서울대 텝스관리위원회,I07,S1,T0,UNK,,"TEPS 홈페이지 외부 공격, 회원 ID·이름·전화·생년월일 유출",https://www.donga.com/news/amp/all/20261219/135230011/1,동아일보,2026-12-20
-2026-12-19,2026-12,싸토리우스코리아바이오텍,I06,UNK,T0,UNK,,"외부 무단 접근, 거래처 담당자 이름·연락처·소속 유출 가능",https://www.nbntv.co.kr/news/articleView.html?idxno=4029387,내외경제TV,2026-12-20
-2026-12-19,2026-12,인천공항시설관리(위탁 ERP),I09,S5,T2,UNK,,"위탁 ERP 침투로 직원 정보 유출 가능, 한 달 새 두 번째",https://www.nbntv.co.kr/news/articleView.html?idxno=4029378,내외경제TV,2026-12-20
-2026-12-19,2026-12,교보문고(학회·학술지 홈페이지 서비스),I13,S5,T2,UNK,,"학회 홈페이지 위탁 서비스 회원 DB 침해, 학회·연구소 42곳 ID·비밀번호 유출",https://www.nbntv.co.kr/news/articleView.html?idxno=4029391,내외경제TV,2026-12-20
+2026-12-19,2026-12,노는법(바바그라운드),I03,S6,T0,M2,,"관리자 계정 탈취로 운영서버 접근, 회원·예약자 정보와 일부 주민번호 유출",https://www.globale.co.kr/news/articleView.html?idxno=42369,글로벌이코노믹,2026-12-21
+2026-12-19,2026-12,서울대 텝스관리위원회,I07,S1,T0,UNK,,"TEPS 홈페이지 외부 공격, 회원 ID·이름·전화·생년월일 유출",https://www.donga.com/news/amp/all/20261219/135230011/1,동아일보,2026-12-21
+2026-12-19,2026-12,싸토리우스코리아바이오텍,I06,UNK,T0,UNK,,"외부 무단 접근, 거래처 담당자 이름·연락처·소속 유출 가능",https://www.nbntv.co.kr/news/articleView.html?idxno=4029387,내외경제TV,2026-12-21
+2026-12-19,2026-12,인천공항시설관리(위탁 ERP),I09,S5,T2,UNK,,"위탁 ERP 침투로 직원 정보 유출 가능, 한 달 새 두 번째",https://www.nbntv.co.kr/news/articleView.html?idxno=4029378,내외경제TV,2026-12-21
+2026-12-19,2026-12,교보문고(학회·학술지 홈페이지 서비스),I13,S5,T2,UNK,,"학회 홈페이지 위탁 서비스 회원 DB 침해, 학회·연구소 42곳 ID·비밀번호 유출",https://www.nbntv.co.kr/news/articleView.html?idxno=4029391,내외경제TV,2026-12-21
 2026-12-18,2026-12,모비릭스,I03,S6,T0,M2,,"외부 무단 접근으로 직원 이름·이메일, 게임 이용자 식별자 유출(유출 접근키 확인)",https://www.dailysecu.com/news/articleView.html?idxno=210334,데일리시큐,2026-12-18
 2026-12-18,2026-12,닷즈(GBUTS),I03,S2,T0,M1,,"OTT 계정공유 서비스 크리덴셜 스터핑 의심, 연락처·계좌·일부 주민번호 등",https://www.nbntv.co.kr/news/articleView.html?idxno=4029286,내외경제TV,2026-12-18
 2026-12-18,2026-12,유원대학교,I07,S1,T0,M3,19,"학습관리시스템(LMS) 취약점 악용, 학번·이름·전화번호 조회",https://www.nbntv.co.kr/news/articleView.html?idxno=4029383,내외경제TV,2026-12-19
