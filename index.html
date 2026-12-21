@@ -20,7 +20,7 @@
 <main class="site-main">
   <section class="home-hero">
     <h1>사이버 위기 뉴스 상황판</h1>
-    <p>2026년 9월 이후 공개된 사고를 산업, 최초 침입 표면, 약한 고리의 위치(신뢰 위치), 공격 기법으로 나눠 매일 정리합니다. 국내판은 개인정보 침해사고를, 해외판은 해외 언론에 보도된 사이버 침해와 IT 장애를 다룹니다.</p>
+    <p>2026년 9월 1일부터 <span id="today">오늘</span>까지 공개된 사고를 산업, 최초 침입 표면, 약한 고리의 위치(신뢰 위치), 공격 기법으로 나눠 매일 정리합니다. 국내판은 개인정보 침해사고를, 해외판은 해외 언론에 보도된 사이버 침해와 IT 장애를 다룹니다.</p>
   </section>
   <div class="home-cards">
     <a class="home-card kr" href="kr/">
@@ -69,5 +69,6 @@
   }).catch(function () {});
 })();
 </script>
+<script>(function(){var t=new Date(Date.now()+9*3600e3),e=document.getElementById("today");if(e)e.textContent=t.getUTCFullYear()+"년 "+(t.getUTCMonth()+1)+"월 "+t.getUTCDate()+"일";})();</script>
 </body>
 </html>
