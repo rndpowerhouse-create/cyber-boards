@@ -22,7 +22,7 @@ PAGES = {
     },
     "maritime": {
         "title": "선박 사이버 위기 뉴스 상황판",
-        "desc": "2026년 9월 1일부터 오늘까지 국내외에 공개된 해운·항만·선박 사이버 침해와 장애·GNSS 교란을 분류한 상황판",
+        "desc": "2026년 1월 1일부터 오늘까지 국내외에 공개된 해운·항만·선박 사이버 침해와 장애·GNSS 교란을 분류한 상황판",
         "sources": {"incidents": "data/incidents.csv", "items": "data/items.csv",
                     "logos": "data/logos.csv", "flags": "data/flags.csv"},
     },
