@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>사이버 위기 뉴스 상황판</title>
-<meta name="description" content="국내 개인정보 침해사고와 해외 사이버 위기(침해·IT 장애)를 매일 정리하는 상황판">
+<meta name="description" content="국내 개인정보 침해사고, 해외 사이버 위기(침해·IT 장애), 선박 사이버 위기(해운·항만·GNSS 교란)를 매일 정리하는 상황판">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/theme.css">
 <script src="assets/d3.min.js"></script>
@@ -15,12 +15,13 @@
   <div class="site-links">
     <a href="kr/">국내 사이버 침해사고 뉴스 상황판</a>
     <a href="global/">해외 사이버 위기 뉴스 상황판</a>
+    <a href="maritime/">선박 사이버 위기 뉴스 상황판</a>
   </div>
 </nav>
 <main class="site-main">
   <section class="home-hero">
     <h1>사이버 위기 뉴스 상황판</h1>
-    <p>2026년 9월 1일부터 <span id="today">오늘</span>까지 공개된 사고를 산업, 최초 침입 표면, 약한 고리의 위치(신뢰 위치), 공격 기법으로 나눠 매일 정리합니다. 국내판은 개인정보 침해사고를, 해외판은 해외 언론에 보도된 사이버 침해와 IT 장애를 다룹니다.</p>
+    <p>2026년 9월 1일부터 <span id="today">오늘</span>까지 공개된 사고를 산업, 최초 침입 표면, 약한 고리의 위치(신뢰 위치), 공격 기법으로 나눠 매일 정리합니다. 국내판은 개인정보 침해사고를, 해외판은 해외 언론에 보도된 사이버 침해와 IT 장애를, 선박판은 국내외 해운·항만·선박의 사이버 침해와 장애·GNSS 교란을 다룹니다.</p>
   </section>
   <div class="home-cards">
     <a class="home-card kr" href="kr/">
@@ -40,6 +41,25 @@
         <div><b data-stat="gl-total">—</b><span>누적 위기</span></div>
         <div><b data-stat="gl-month">—</b><span>이번 달</span></div>
         <div><b data-stat="gl-added">—</b><span>최근 추가일</span></div>
+      </div>
+      <span class="home-go">상황판 열기 →</span>
+    </a>
+    <a class="home-card maritime" href="maritime/">
+      <h2>선박 사이버 위기 뉴스 상황판</h2>
+      <p>선사·항만·선박의 사이버 침해와 운항·서비스 중단, 해역별 사고 수와 GNSS 교란 경보</p>
+      <div class="home-stats">
+        <div>
+<b data-stat="mr-total">—</b>
+<span>누적 위기</span>
+</div>
+        <div>
+<b data-stat="mr-month">—</b>
+<span>이번 달</span>
+</div>
+        <div>
+<b data-stat="mr-added">—</b>
+<span>최근 추가일</span>
+</div>
       </div>
       <span class="home-go">상황판 열기 →</span>
     </a>
@@ -66,6 +86,12 @@
     var gm = rows.map(function (r) { return r.month; }).filter(Boolean).sort().pop();
     set('gl-month', fmt(rows.filter(function (r) { return r.month === gm; }).length));
     set('gl-added', md(rows.map(function (r) { return r.added_at; }).filter(Boolean).sort().pop()));
+  }).catch(function () {});
+  get('maritime/data/incidents.csv').then(function (rows) {
+    set('mr-total', fmt(rows.length));
+    var mm = rows.map(function (r) { return r.month; }).filter(Boolean).sort().pop();
+    set('mr-month', fmt(rows.filter(function (r) { return r.month === mm; }).length));
+    set('mr-added', md(rows.map(function (r) { return r.added_at; }).filter(Boolean).sort().pop()));
   }).catch(function () {});
 })();
 </script>

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""src/*.html(상황판 본문)을 사이트 머리글·바닥글·런타임으로 감싸 kr/, global/ 의 index.html 을 만든다.
+"""src/*.html(상황판 본문)을 사이트 머리글·바닥글·런타임으로 감싸 kr/, global/, maritime/ 의 index.html 을 만든다.
 
     python3 tools/build.py
 """
@@ -20,6 +20,12 @@ PAGES = {
         "sources": {"incidents": "data/incidents.csv", "items": "data/items.csv",
                     "logos": "data/logos.csv", "flags": "data/flags.csv"},
     },
+    "maritime": {
+        "title": "선박 사이버 위기 뉴스 상황판",
+        "desc": "2026년 9월 1일부터 오늘까지 국내외에 공개된 해운·항만·선박 사이버 침해와 장애·GNSS 교란을 분류한 상황판",
+        "sources": {"incidents": "data/incidents.csv", "items": "data/items.csv",
+                    "logos": "data/logos.csv", "flags": "data/flags.csv"},
+    },
 }
 
 NAV = """<nav class="site-nav" aria-label="사이트">
@@ -27,6 +33,7 @@ NAV = """<nav class="site-nav" aria-label="사이트">
   <div class="site-links">
     <a href="{root}kr/"{kr}>국내 사이버 침해사고 뉴스 상황판</a>
     <a href="{root}global/"{gl}>해외 사이버 위기 뉴스 상황판</a>
+    <a href="{root}maritime/"{mr}>선박 사이버 위기 뉴스 상황판</a>
   </div>
 </nav>"""
 
@@ -38,7 +45,7 @@ FOOT = """<footer class="site-foot">
 
 def nav(active, root="../"):
     cur = ' aria-current="page"'
-    return NAV.format(root=root, site=SITE, kr=cur if active == "kr" else "", gl=cur if active == "global" else "")
+    return NAV.format(root=root, site=SITE, kr=cur if active == "kr" else "", gl=cur if active == "global" else "", mr=cur if active == "maritime" else "")
 
 
 def build(key, cfg):

@@ -127,6 +127,7 @@ a { color: var(--chart-1); }
 }
 .home-card::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--chart-1); }
 .home-card.global::before { background: var(--color-bad); }
+.home-card.maritime::before { background: var(--color-warn); }
 .home-card:hover, .home-card:focus { border-color: var(--chart-1); transform: translateY(-2px); }
 .home-card h2 { margin: 0; font-size: 20px; }
 .home-card p { margin: 0; color: var(--color-fg-muted); }
