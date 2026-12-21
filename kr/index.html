@@ -111,7 +111,7 @@ a.bd-ticker-item:hover{text-decoration:underline}
   </section>
   <header id="top">
     <h1 class="bd-title">국내 사이버 침해사고 뉴스 상황판</h1>
-    <p class="bd-lede">2026년 9월 이후 공개된 사고는 <b data-draw="t-total" data-source="kpi" data-field="total" class="dash-skeleton">—</b>건이며, 가장 많은 산업은 <b data-draw="t-topind" data-source="by_industry" data-field="label" data-row="0" class="dash-skeleton">—</b>(<span data-draw="t-topind-n" data-source="by_industry" data-field="n" data-row="0" class="dash-skeleton">—</span>건)입니다. 이 중 다수 고객을 둔 SaaS·클라우드 공급자를 거쳐 번진 1:N 사고(T2·T3)가 <b data-draw="t-supply" data-source="kpi" data-field="supply_share" class="dash-skeleton">—</b>를 차지합니다.</p>
+    <p class="bd-lede">2026년 9월 1일부터 <span data-draw="t-today">오늘</span>까지 공개된 사고는 <b data-draw="t-total" data-source="kpi" data-field="total" class="dash-skeleton">—</b>건이며, 가장 많은 산업은 <b data-draw="t-topind" data-source="by_industry" data-field="label" data-row="0" class="dash-skeleton">—</b>(<span data-draw="t-topind-n" data-source="by_industry" data-field="n" data-row="0" class="dash-skeleton">—</span>건)입니다. 이 중 다수 고객을 둔 SaaS·클라우드 공급자를 거쳐 번진 1:N 사고(T2·T3)가 <b data-draw="t-supply" data-source="kpi" data-field="supply_share" class="dash-skeleton">—</b>를 차지합니다.</p>
     <p class="bd-sub">최근 데이터 추가일 <span data-draw="t-added" data-source="kpi" data-field="last_added" class="dash-skeleton">—</span> · 매일 뉴스 검색으로 새 사고를 추가합니다.</p>
   </header>
 
@@ -121,7 +121,7 @@ a.bd-ticker-item:hover{text-decoration:underline}
   </section>
 
   <section class="bd-tiles" id="kpis">
-    <div class="bd-card" id="kpi-total"><div class="bd-k">누적 사고 (2026.9~)</div><div class="bd-v" data-draw="k-total" data-source="kpi" data-field="total">—</div><div class="bd-spark" data-draw="sp-total"></div><div class="bd-delta" data-draw="d-total">—</div><div class="bd-n">공개일 기준 건수 · 막대는 월별 사고 건수</div></div>
+    <div class="bd-card" id="kpi-total"><div class="bd-k">누적 사고 (<span data-draw="k-range">2026.9.1~오늘</span>)</div><div class="bd-v" data-draw="k-total" data-source="kpi" data-field="total">—</div><div class="bd-spark" data-draw="sp-total"></div><div class="bd-delta" data-draw="d-total">—</div><div class="bd-n">공개일 기준 건수 · 막대는 월별 사고 건수</div></div>
     <div class="bd-card" id="kpi-day"><div class="bd-k">어제 공개 사고</div><div class="bd-v" data-draw="k-day" data-source="kpi" data-field="day_n">—</div><div class="bd-spark" data-draw="sp-day"></div><div class="bd-delta" data-draw="d-day">—</div><div class="bd-n" data-draw="k-day-n">—</div></div>
     <div class="bd-card" id="kpi-month"><div class="bd-k">이번 달 사고</div><div class="bd-v" data-draw="k-month" data-source="kpi" data-field="this_month">—</div><div class="bd-spark" data-draw="sp-month"></div><div class="bd-delta" data-draw="d-month">—</div><div class="bd-n" data-draw="k-month-n">—</div></div>
     <div class="bd-card" id="kpi-supply"><div class="bd-k">1:N 공급망 사고 (T2·T3)</div><div class="bd-v" data-draw="k-supply" data-source="kpi" data-field="supply_n">—</div><div class="bd-spark" data-draw="sp-supply"></div><div class="bd-delta" data-draw="d-supply">—</div><div class="bd-n">전체의 <span data-draw="k-supply-s" data-source="kpi" data-field="supply_share">—</span> · 이번 달 <span data-draw="d-supply-m">—</span></div></div>
@@ -449,6 +449,9 @@ dash.calc('scale', {
   });
   delta('d-total', (k) => [k.total, k.total_prev, '전월 말 대비']);
   delta('d-day', (k) => [k.day_n, k.day_prev_n, '전일 대비']);
+  const todayKst = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+  dash.draw('t-today', (el) => { const t = todayKst(); el.textContent = `${t.slice(0, 4)}년 ${Number(t.slice(5, 7))}월 ${Number(t.slice(8))}일(오늘)`; });
+  dash.draw('k-range', (el) => { const t = todayKst(); el.textContent = `2026.9.1~${Number(t.slice(5, 7))}.${Number(t.slice(8))}`; });
   simple('k-day', (k) => BD.fmtN(k.day_n));
   simple('k-day-n', (k) => `${Number(k.day.slice(5, 7))}.${Number(k.day.slice(8))} 공개분 · 1:N 공급망 ${k.day_sup}건 · 그제 ${k.day_prev_n}건`);
   const spark = (name, get) => dash.draw(name, (el) => {
