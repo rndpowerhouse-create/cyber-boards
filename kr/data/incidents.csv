@@ -1,5 +1,6 @@
 date,month,org,industry,surface,trust,method,affected,note,source_url,source_name,added_at
 2026-12-22,2026-12,호스팅케이알(메가존),I13,S1,T2,UNK,,도메인 소유자 변경 신청 고객 이름·이메일·도메인 유출,https://www.dailysecu.com/news/articleView.html?idxno=210411,데일리시큐,2026-12-22
+2026-12-22,2026-12,마캉스(뷰리드),I03,S2,T0,M1,,"서버 로그 조회 기능 접근통제 우회, 회원 전화번호·이메일 담긴 로그 유출",https://www.nbntv.co.kr/news/articleView.html?idxno=4029472,내외경제TV,2026-12-23
 2026-12-21,2026-12,H&M코리아,I04,S5,T1,UNK,,"외부 반품 서비스 업체 해킹, 고객 이름·연락처·주소·주문정보 유출",https://www.nbntv.co.kr/news/articleView.html?idxno=4029467,내외경제TV,2026-12-22
 2026-12-21,2026-12,엘리가오더(에스큐아이소프트),I13,S5,T2,M2,,"관리자 계정 무단 생성·키오스크 원격 접속, 고객사 임직원·결제 정보 유출",https://www.nbntv.co.kr/news/articleView.html?idxno=4029465,내외경제TV,2026-12-22
 2026-12-21,2026-12,한경닷컴,I12,S5,T0,M2,,"탈취한 관리자 계정으로 통합회원 시스템 접근, 회원 ID·이메일 유출",https://zdnet.co.kr/view/?no=20261221141524,지디넷코리아,2026-12-22
