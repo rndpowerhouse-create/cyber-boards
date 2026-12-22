@@ -403,11 +403,8 @@ dash.calc('scale', {
 (function () {
   const BD = window.BD;
   const kpi = () => { const d = dash.data('kpi'); return d.status === 'ok' && d.data && d.data[0] ? d.data[0] : null; };
-  const simple = (name, get) => dash.draw(name, (el) => {
-    const k = kpi(); const d = dash.data('kpi');
-    if (d.status !== 'loading') el.classList.remove('dash-skeleton');
-    el.textContent = k ? get(k) : '—';
-  });
+  const countUp = (el, text) => { const m = /^([^0-9]*)([0-9][0-9,]*(?:\.[0-9]+)?)(.*)$/.exec(text); const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches; if (!m || reduce || el.dataset.cu === text) { el.dataset.cu = text; el.textContent = text; return; } el.dataset.cu = text; const target = Number(m[2].replace(/,/g, '')); const dec = (m[2].split('.')[1] || '').length; const comma = m[2].includes(','); const fmt = (v) => dec ? v.toFixed(dec) : (comma ? Math.round(v).toLocaleString('en-US') : String(Math.round(v))); const t0 = performance.now(), dur = 1400; const step = (t) => { if (el.dataset.cu !== text) return; const p = Math.min(1, (t - t0) / dur); const e = 1 - Math.pow(1 - p, 3); el.textContent = p < 1 ? m[1] + fmt(target * e) + m[3] : text; if (p < 1) requestAnimationFrame(step); }; el.textContent = m[1] + fmt(0) + m[3]; requestAnimationFrame(step); };
+  const simple = (name, get) => dash.draw(name, (el) => { const k = kpi(); const d = dash.data('kpi'); if (d.status !== 'loading') el.classList.remove('dash-skeleton'); const v = k ? get(k) : '—'; if (el.classList.contains('bd-v')) countUp(el, v); else el.textContent = v; });
   simple('t-total', (k) => BD.fmtN(k.total));
   simple('t-supply', (k) => k.supply_share);
   simple('t-added', (k) => k.last_added || '—');
