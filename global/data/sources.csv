@@ -1,0 +1,137 @@
+domain,outlet,country,kind
+abcnews.com,ABC News,US,media
+goodmorningamerica.com,ABC News,US,media
+abcnews.go.com,ABC News,US,media
+apnews.com,AP,US,media
+bleepingcomputer.com,BleepingComputer,US,media
+boston.com,Boston.com,US,media
+businessinsurance.com,Business Insurance,US,media
+clickorlando.com,WKMG ClickOrlando,US,media
+cnn.com,CNN,US,media
+cryptobriefing.com,Crypto Briefing,US,media
+csoonline.com,CSO Online,US,media
+cybersecuritydive.com,Cybersecurity Dive,US,media
+darkreading.com,Dark Reading,US,media
+edweek.org,Education Week,US,media
+firstalert4.com,First Alert 4,US,media
+floridaphoenix.com,Florida Phoenix,US,media
+foxnews.com,Fox News,US,media
+hipaajournal.com,HIPAA Journal,US,media
+insurancejournal.com,Insurance Journal,US,media
+kjzz.org,KJZZ,US,media
+kotatv.com,KOTA,US,media
+latintimes.com,Latin Times,US,media
+malwarebytes.com,Malwarebytes,US,media
+networkworld.com,Network World,US,media
+news4jax.com,News4JAX,US,media
+nextgov.com,Nextgov,US,media
+oodaloop.com,OODAloop,US,media
+people.com,People,US,media
+politico.com,Politico,US,media
+scworld.com,SC Media,US,media
+securityweek.com,SecurityWeek,US,media
+skift.com,Skift,US,media
+staradvertiser.com,Star-Advertiser,US,media
+statescoop.com,StateScoop,US,media
+techcrunch.com,TechCrunch,US,media
+techrepublic.com,TechRepublic,US,media
+theblock.co,The Block,US,media
+thehill.com,The Hill,US,media
+therecord.media,The Record,US,media
+ticketnews.com,TicketNews,US,media
+tomsguide.com,Tom's Guide,US,media
+wvtm13.com,WVTM 13,US,media
+yahoo.com,Yahoo,US,media
+finance.yahoo.com,Yahoo,US,media
+cbsnews.com,CBS News,US,media
+computing.co.uk,Computing,GB,media
+gamingonlinux.com,GamingOnLinux,GB,media
+ibtimes.co.uk,IBTimes UK,GB,media
+infosecurity-magazine.com,Infosecurity Magazine,GB,media
+itv.com,ITV News,GB,media
+mlex.com,MLex,GB,media
+propertywire.com,Property Wire,GB,media
+reuters.com,Reuters,GB,media
+sqmagazine.co.uk,SQ Magazine,GB,media
+techradar.com,TechRadar,GB,media
+theguardian.com,The Guardian,GB,media
+theregister.com,The Register,GB,media
+abc.net.au,ABC News (AU),AU,media
+cyberdaily.au,Cyber Daily,AU,media
+eftm.com,EFTM,AU,media
+itnews.com.au,iTnews,AU,media
+sbs.com.au,SBS News,AU,media
+afloat.ie,Afloat,IE,media
+irishtimes.com,The Irish Times,IE,media
+aljazeera.com,Al Jazeera,QA,media
+qatar-tribune.com,Qatar Tribune,QA,media
+ascii.jp,ASCII.jp,JP,media
+en.gamespark.jp,Game*Spark,JP,media
+japantoday.com,Japan Today,JP,media
+watch.impress.co.jp,Impress Watch,JP,media
+asiaone.com,AsiaOne,SG,media
+marketing-interactive.com,Marketing-Interactive,SG,media
+mothership.sg,Mothership,SG,media
+business-standard.com,Business Standard,IN,media
+cybersecuritynews.com,Cybersecurity News,IN,media
+outlookindia.com,Outlook India,IN,media
+the420.in,The420.in,IN,media
+thehackernews.com,The Hacker News,IN,media
+uniindia.com,UNI,IN,media
+cybernews.com,Cybernews,LT,media
+dhnet.be,DH,BE,media
+vrt.be,VRT NWS,BE,media
+rtbf.be,RTBF,BE,media
+dutchitchannel.nl,Dutch IT Channel,NL,media
+nltimes.nl,NL Times,NL,media
+thenextweb.com,The Next Web,NL,media
+eco.sapo.pt,ECO,PT,media
+observador.pt,Observador,PT,media
+economicnewsbrasil.com.br,Economic News Brasil,BR,media
+riotimesonline.com,The Rio Times,BR,media
+economiematin.fr,Économie Matin,FR,media
+euronews.com,Euronews,FR,media
+frenchbreaches.com,FrenchBreaches,FR,media
+en.ilsole24ore.com,Il Sole 24 Ore,IT,media
+securityaffairs.com,Security Affairs,IT,media
+excelsior.com.mx,Excélsior,MX,media
+expats.cz,Expats.cz,CZ,media
+globalnews.ca,Global News,CA,media
+helpnetsecurity.com,Help Net Security,HR,media
+infobae.com,Infobae,AR,media
+itweb.africa,ITWeb Africa,ZA,media
+citizen.co.za,The Citizen,ZA,media
+iol.co.za,IOL,ZA,media
+enca.com,eNCA,ZA,media
+jamaica-gleaner.com,Jamaica Gleaner,JM,media
+khaleejtimes.com,Khaleej Times,AE,media
+live.deutsche-boerse.com,dpa-AFX,DE,media
+t-online.de,t-online,DE,media
+nationthailand.com,The Nation Thailand,TH,media
+nordiskpost.com,Nordisk Post,NO,media
+swissinfo.ch,Swissinfo,CH,media
+nau.ch,Nau.ch,CH,media
+thestar.com.my,The Star,MY,media
+vinetur.com,Vinetur,ES,media
+vol.at,VOL.AT,AT,media
+orf.at,ORF,AT,media
+haberturk.com,Habertürk,TR,media
+naftemporiki.gr,Naftemporiki,GR,media
+tass.ru,TASS,RU,media
+rmf24.pl,RMF24,PL,media
+tvnet.lv,TVNET,LV,media
+yle.fi,Yle,FI,media
+gna.org.gh,GNA,GH,media
+periskopi.com,Periskopi,XK,media
+beinsure.com,Beinsure,,media
+breachnews.com,BreachNews,,media
+coincentral.com,CoinCentral,,media
+cyberinsider.com,CyberInsider,,media
+glitchwire.com,Glitchwire,,media
+hol.org,HOL,,media
+thetraveler.org,The Traveler,,media
+dickerdata.com.au,,,official
+fujicco.co.jp,,,official
+tokyo-gas.co.jp,,,official
+toyoko-inn.com,,,official
+united-arrows.co.jp,,,official
