@@ -3,12 +3,17 @@ date,month,org,industry,surface,trust,method,affected,note,source_url,source_nam
 2026-12-25,2026-12,네이버클라우드,I13,S11,T0,UNK,,"공공용 쿠버네티스 서비스 비정상 접근, 관리자 계정 이메일·전화번호 일부 유출",https://news.mtn.co.kr/article/2026122520560897517,MTN,2026-12-26
 2026-12-25,2026-12,부산교통공사,I09,S1,T0,UNK,,"부산도시철도 앱 불법 접근, 이름·연락처·비밀번호·CI 등 유출 의심, 조사 중",https://www.nbntv.co.kr/news/articleView.html?idxno=4029739,내외경제TV,2026-12-26
 2026-12-25,2026-12,삼성소리샘복지관,I12,UNK,T0,M5,,"내부 전산시스템 랜섬웨어 감염 의심, 개인정보 유출 여부 조사 중",https://www.nbntv.co.kr/news/articleView.html?idxno=4029738,내외경제TV,2026-12-26
+2026-12-25,2026-12,라이브클래스(퓨쳐스콜레),I07,S5,T2,M1,,"내부 운영 기능 차단 우회, 회원 이름·연락처·이메일 조회(9월 이어 두 번째)",https://www.nbntv.co.kr/news/articleView.html?idxno=4029730,내외경제TV,2026-12-27
+2026-12-25,2026-12,케이에스넷(WEBEDI),I01,S3,T2,M1,3066,"WEBEDI 인증 취약점 악용, 가맹점 고객 카드번호·유효기간 3,066건 유출",https://www.nbntv.co.kr/news/articleView.html?idxno=4029734,내외경제TV,2026-12-27
+2026-12-25,2026-12,하이로컬,I07,UNK,T0,UNK,,"외부 무단 접근으로 백업 파일 다운로드, 회원·트레이너 지원자 정보·페이팔 계정",https://www.nbntv.co.kr/news/articleView.html?idxno=4029729,내외경제TV,2026-12-27
 2026-12-24,2026-12,더화이트커뮤니케이션,I13,S4,T2,UNK,,"AI 고객상담 SaaS 개발용 PC 침입 후 운영시스템·클라우드 접근, 상담원 계정 유출",https://www.globale.co.kr/news/articleView.html?idxno=42463,글로벌이코노믹,2026-12-25
 2026-12-24,2026-12,은행연합회,I01,S3,T0,UNK,59000,"대출모집인 조회 시스템 해킹, 약 5만9천 명 주민번호·연락처·주소 유출",https://www.dailysecu.com/news/articleView.html?idxno=210473,데일리시큐,2026-12-25
 2026-12-24,2026-12,커리어넷,I03,UNK,T0,UNK,,채용 플랫폼 회원정보·이력서·AI 역량검사 결과 유출 공식 확인,https://www.dailysecu.com/news/articleView.html?idxno=210494,데일리시큐,2026-12-25
 2026-12-24,2026-12,아이디에스앤트러스트(대웅그룹),I13,UNK,T1,UNK,,"ERP 시스템 비인가 접근, 임직원·협력사 담당자 연락처 유출 가능",https://www.dailysecu.com/news/articleView.html?idxno=210474,데일리시큐,2026-12-26
 2026-12-24,2026-12,클루커스,I13,UNK,T0,UNK,,"클라우드 MSP 업무 시스템 비정상 접근, 세미나 안내용 연락처 파일 유출",https://www.ddaily.co.kr/page/view/2026122413294504916,디지털데일리,2026-12-26
 2026-12-24,2026-12,연세대학교,I07,S1,T0,M5,,"대표 홈페이지 비정상 접근·협박 메일, 랜섬웨어 추정, 유출 여부 조사 중",https://www.dailysecu.com/news/articleView.html?idxno=210495,데일리시큐,2026-12-26
+2026-12-24,2026-12,광주과학기술원(OpenHPC),I07,S1,T0,UNK,329,"AI 플랫폼 OpenHPC 무단 접근, 회원 DB 복사(비밀번호 해시·연락처·소속)",https://www.dailysecu.com/news/articleView.html?idxno=210497,데일리시큐,2026-12-27
+2026-12-24,2026-12,채널J(대원엔터테인먼트),I12,S5,T0,M4,,로그인 방식 변경 중 관리자 인증 실패로 관리자 페이지 45시간 외부 노출,https://www.dailysecu.com/news/articleView.html?idxno=210493,데일리시큐,2026-12-27
 2026-12-23,2026-12,한국신용카드결제(KOCES),I01,S5,T2,M2,,"가맹점용 스마트RPA 무단 접근, 고객 이름·카드번호·휴대전화번호 유출",https://www.newspim.com/news/view/20261223001286,뉴스핌,2026-12-24
 2026-12-23,2026-12,홈플러스,I04,UNK,T0,UNK,8700,"사내 정보시스템 해킹, 임직원 약 8,700명 이름·생일·전화번호 유출",https://www.news1.kr/industry/distribution/6397218,뉴스1,2026-12-24
 2026-12-23,2026-12,외교부 영사안전콜센터,I08,S5,T0,UNK,210,"SNS 상담시스템 외부 침입, 전·현직 상담관 등 이름·ID·연락처 유출",https://www.news1.kr/diplomacy/defense-diplomacy/6396885,뉴스1,2026-12-24
