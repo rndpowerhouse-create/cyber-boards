@@ -14,11 +14,21 @@ date,month,org,industry,surface,trust,method,affected,note,source_url,source_nam
 2026-12-24,2026-12,연세대학교,I07,S1,T0,M5,,"대표 홈페이지 비정상 접근·협박 메일, 랜섬웨어 추정, 유출 여부 조사 중",https://www.dailysecu.com/news/articleView.html?idxno=210495,데일리시큐,2026-12-26
 2026-12-24,2026-12,광주과학기술원(OpenHPC),I07,S1,T0,UNK,329,"AI 플랫폼 OpenHPC 무단 접근, 회원 DB 복사(비밀번호 해시·연락처·소속)",https://www.dailysecu.com/news/articleView.html?idxno=210497,데일리시큐,2026-12-27
 2026-12-24,2026-12,채널J(대원엔터테인먼트),I12,S5,T0,M4,,로그인 방식 변경 중 관리자 인증 실패로 관리자 페이지 45시간 외부 노출,https://www.dailysecu.com/news/articleView.html?idxno=210493,데일리시큐,2026-12-27
+2026-12-24,2026-12,글로우픽(글로우데이즈),I03,S5,T0,UNK,1176994,"관리자 시스템 불법 접근, 회원 117만여 계정 연락처·주소·암호화 비밀번호 유출",https://www.etoday.co.kr/news/view/2665315,이투데이,2026-12-27
+2026-12-24,2026-12,서울대학교병원,I06,S5,T2,UNK,,"카드결제 위탁업체 해킹 여파, 결제 고객 환자번호·카드번호 일부 유출",https://www.boannews.com/news/articleView.html?idxno=148241,보안뉴스,2026-12-27
+2026-12-24,2026-12,인제대 백병원(부산·해운대),I06,S5,T2,M2,,"결제 위탁사 한국신용카드결제 해킹 여파, 환자 이름·고객번호·카드번호 유출",https://www.kookje.co.kr/news2011/asp/newsbody.asp?key=20261225.22008008552,국제신문,2026-12-27
+2026-12-24,2026-12,뉴지스탁,I01,UNK,T0,UNK,,"비인가 접근으로 전 서비스 중단, 회원 연락처·로그인 정보 유출 가능성",https://news-s.kr/articles/L261224172136e3af,뉴스S,2026-12-27
+2026-12-24,2026-12,삼환기업,I11,UNK,T0,M5,,"랜섬웨어로 사내 서버 마비, 임직원·수분양자·협력사 정보 유출 의심",https://www.nbntv.co.kr/news/articleView.html?idxno=4029684,내외경제TV,2026-12-27
+2026-12-24,2026-12,티맥스티베로,I13,S5,T0,UNK,,"업무 시스템 GTIMS 비인가 DB 조회, 이름·연락처·암호화 비밀번호 유출 가능",https://www.nbntv.co.kr/news/articleView.html?idxno=4029720,내외경제TV,2026-12-27
+2026-12-24,2026-12,플릿튠,I12,S2,T0,UNK,,조회 기능 비정상 호출로 문의 고객 이름·연락처·회사명 등 유출,https://www.cnbnews.com/news/articleView.html?idxno=1030339,CNB뉴스,2026-12-27
+2026-12-24,2026-12,웅진(SAP B1 Help),I13,S1,T2,UNK,,"ERP 고객지원 서버 악성코드 감염, 이름·휴대전화·이메일 유출 가능성",https://www.nbntv.co.kr/news/articleView.html?idxno=4029728,내외경제TV,2026-12-27
+2026-12-24,2026-12,디케이테크인,I13,S5,T2,UNK,,"스마트민원행정 데모·마을방송 관리자 시스템 불법 접근, 연락처·비밀번호 유출",https://www.dailysecu.com/news/articleView.html?idxno=210500,데일리시큐,2026-12-27
 2026-12-23,2026-12,한국신용카드결제(KOCES),I01,S5,T2,M2,,"가맹점용 스마트RPA 무단 접근, 고객 이름·카드번호·휴대전화번호 유출",https://www.newspim.com/news/view/20261223001286,뉴스핌,2026-12-24
 2026-12-23,2026-12,홈플러스,I04,UNK,T0,UNK,8700,"사내 정보시스템 해킹, 임직원 약 8,700명 이름·생일·전화번호 유출",https://www.news1.kr/industry/distribution/6397218,뉴스1,2026-12-24
 2026-12-23,2026-12,외교부 영사안전콜센터,I08,S5,T0,UNK,210,"SNS 상담시스템 외부 침입, 전·현직 상담관 등 이름·ID·연락처 유출",https://www.news1.kr/diplomacy/defense-diplomacy/6396885,뉴스1,2026-12-24
 2026-12-23,2026-12,리벨리온,I05,UNK,T0,M2,,"탈취한 인증정보로 일부 시스템 무단 접근, 이용자 ID·이름·비밀번호 해시 유출",https://www.globale.co.kr/news/articleView.html?idxno=42454,글로벌이코노믹,2026-12-25
 2026-12-23,2026-12,왓챠,I03,S1,T0,M1,694,"선물하기 조회 취약점·TV 로그인 코드 대입, 회원 694명 선물 내역 유출",https://www.ddaily.co.kr/page/view/2026122410364901185,디지털데일리,2026-12-26
+2026-12-23,2026-12,국제성모병원,I06,S5,T2,UNK,,"[소급] 결제 위탁사 한국신용카드결제 해킹 여파, 결제 고객 환자번호 유출",https://www.dailysecu.com/news/articleView.html?idxno=210486,데일리시큐,2026-12-27
 2026-12-22,2026-12,호스팅케이알(메가존),I13,S1,T2,UNK,,도메인 소유자 변경 신청 고객 이름·이메일·도메인 유출,https://www.dailysecu.com/news/articleView.html?idxno=210411,데일리시큐,2026-12-22
 2026-12-22,2026-12,마캉스(뷰리드),I03,S2,T0,M1,,"서버 로그 조회 기능 접근통제 우회, 회원 전화번호·이메일 담긴 로그 유출",https://www.nbntv.co.kr/news/articleView.html?idxno=4029472,내외경제TV,2026-12-23
 2026-12-22,2026-12,오메가 온라인 스토어(스와치그룹코리아),I04,S1,T0,UNK,,"제3자 무단 접근, 2017~21년 주문 고객 이름·연락처·구매금액 유출",https://www.fnnews.com/news/202612222226260306,파이낸셜뉴스,2026-12-24
