@@ -18,7 +18,7 @@ PAGES = {
         "title": "해외 사이버 위기 뉴스 상황판",
         "desc": "2026년 9월 1일부터 오늘까지 해외 언론에 공개된 사이버 침해와 IT 장애를 분류한 상황판",
         "sources": {"incidents": "data/incidents.csv", "items": "data/items.csv",
-                    "logos": "data/logos.csv", "flags": "data/flags.csv"},
+                    "logos": "data/logos.csv", "flags": "data/flags.csv", "sources": "data/sources.csv"},
     },
     "maritime": {
         "title": "선박 사이버 위기 뉴스 상황판",
