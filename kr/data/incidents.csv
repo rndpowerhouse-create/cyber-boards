@@ -23,6 +23,7 @@ date,month,org,industry,surface,trust,method,affected,note,source_url,source_nam
 2026-12-24,2026-12,플릿튠,I12,S2,T0,UNK,,조회 기능 비정상 호출로 문의 고객 이름·연락처·회사명 등 유출,https://www.cnbnews.com/news/articleView.html?idxno=1030339,CNB뉴스,2026-12-27
 2026-12-24,2026-12,웅진(SAP B1 Help),I13,S1,T2,UNK,,"ERP 고객지원 서버 악성코드 감염, 이름·휴대전화·이메일 유출 가능성",https://www.nbntv.co.kr/news/articleView.html?idxno=4029728,내외경제TV,2026-12-27
 2026-12-24,2026-12,디케이테크인,I13,S5,T2,UNK,,"스마트민원행정 데모·마을방송 관리자 시스템 불법 접근, 연락처·비밀번호 유출",https://www.dailysecu.com/news/articleView.html?idxno=210500,데일리시큐,2026-12-27
+2026-12-24,2026-12,중원대학교,I07,S5,T0,UNK,,"학사 DB 외부 조회 흔적, 주민번호·계좌·비밀번호·보호자 정보 유출 추정",https://www.boannews.com/news/articleView.html?idxno=148246,보안뉴스,2026-12-27
 2026-12-23,2026-12,한국신용카드결제(KOCES),I01,S5,T2,M2,,"가맹점용 스마트RPA 무단 접근, 고객 이름·카드번호·휴대전화번호 유출",https://www.newspim.com/news/view/20261223001286,뉴스핌,2026-12-24
 2026-12-23,2026-12,홈플러스,I04,UNK,T0,UNK,8700,"사내 정보시스템 해킹, 임직원 약 8,700명 이름·생일·전화번호 유출",https://www.news1.kr/industry/distribution/6397218,뉴스1,2026-12-24
 2026-12-23,2026-12,외교부 영사안전콜센터,I08,S5,T0,UNK,210,"SNS 상담시스템 외부 침입, 전·현직 상담관 등 이름·ID·연락처 유출",https://www.news1.kr/diplomacy/defense-diplomacy/6396885,뉴스1,2026-12-24
