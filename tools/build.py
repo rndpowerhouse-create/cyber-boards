@@ -75,13 +75,17 @@ def build(key, cfg):
 </body>
 </html>
 """
+    write(key, html)
+
+
+def write(key, html):
     # 브라우저·Pages 캐시(10분)가 옛 JS를 쓰지 않도록 스크립트·CSS 주소에 내용 해시를 붙인다
     def _v(m):
         f = (ROOT / key / m.group(2)).resolve()
         if not f.is_file():
             return m.group(0)
         return f'{m.group(1)}="{m.group(2)}?v={hashlib.md5(f.read_bytes()).hexdigest()[:8]}"'
-    html = re.sub(r'(src|href)="((?:\.\./)?[\w/.-]+\.(?:js|css))"', _v, html)
+    html = re.sub(r'(src|href)="((?:\.\./)*[\w/.-]+\.(?:js|css))"', _v, html)
     (ROOT / key / "index.html").write_text(html, encoding="utf-8")
     print("wrote", key + "/index.html")
 
@@ -89,3 +93,5 @@ def build(key, cfg):
 if __name__ == "__main__":
     for k, c in PAGES.items():
         build(k, c)
+    # 통항량 지도: 머리글 없이 카드 안(iframe)과 전체 화면에서 함께 쓴다
+    write("maritime/transit", (ROOT / "src/maritime-transit.html").read_text(encoding="utf-8"))
