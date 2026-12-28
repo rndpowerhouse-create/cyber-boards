@@ -10,6 +10,7 @@
 | `kr/` | 국내 개인정보 침해사고 현황. 데이터 `kr/data/incidents.csv`, `items.csv` |
 | `global/` | 해외 사이버 위기 상황판. 스크립트 `bd.js`, `calc.js`, `draw.js`, 데이터 `global/data/*.csv` |
 | `maritime/` | 선박 사이버 위기 상황판(해운·항만·선박 침해, 장애·GNSS 교란). 해외판 스크립트를 선박 분류(V·S·T·M·F)로 바꾼 것. 데이터 `maritime/data/*.csv`, 추가 도구 `tools/maritime/` |
+| `maritime/transit/` | 통항량 지도(3D·2D). 본문은 `src/maritime-transit.html`, 통항 자료 `transit.js`는 `tools/maritime/build_transit.py`로 만들고 사고는 `maritime/data/incidents.csv`를 읽습니다. globe.gl(MIT) 사용 |
 | `assets/` | 공통 테마(`theme.css`), d3 v7(ISC 라이선스), 페이지 런타임(`dash-shim.js`) |
 | `src/` | 상황판 본문 HTML 원본. `python3 tools/build.py`로 `kr/`, `global/`, `maritime/`의 `index.html`을 다시 만듭니다 |
 | `tools/sync_data.sh` | 프로젝트 폴더의 마스터 CSV를 복사해 커밋·푸시 (일일 갱신 작업용) |
