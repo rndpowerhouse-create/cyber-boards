@@ -4,6 +4,10 @@ date,month,org,industry,surface,trust,method,affected,note,source_url,source_nam
 2026-12-28,2026-12,교보증권,I01,S1,T0,M1,992,"비로그인 조회 서비스 외부 IP 반복 접속, 고객·임직원 정보 유출",https://www.dailysecu.com/news/articleView.html?idxno=210565,데일리시큐,2026-12-29
 2026-12-28,2026-12,동원F&B(매트릭스클라우드),I05,S5,T2,UNK,5168,"콜센터 위탁사 서버 침입, 고객 전화번호·통화일시 유출",https://www.dailysecu.com/news/articleView.html?idxno=210564,데일리시큐,2026-12-29
 2026-12-28,2026-12,GC녹십자,I05,S4,T0,M5,,"인크랜섬 공격으로 내부 업무문서 일부 유출 확인, 개인정보 유출은 미확인",https://www.dailysecu.com/news/articleView.html?idxno=210552,데일리시큐,2026-12-29
+2026-12-28,2026-12,카카오클라우드(카카오엔터프라이즈),I13,S11,T0,M2,,"관리자 계정 탈취, 이용자 이메일·이름·비밀번호와 클라우드 인증키 유출 정황",https://zdnet.co.kr/view/?no=20261228181612,ZDNet Korea,2026-12-29
+2026-12-28,2026-12,대한의사협회,I06,S1,T0,M1,,"홈페이지에 관리자 계정 무단 생성, 회원 인적사항·학력·면허 정보 유출",https://www.mt.co.kr/society/2026/12/28/2026122821485269005,머니투데이,2026-12-29
+2026-12-28,2026-12,매트릭스클라우드,I13,S5,T0,M3,,"콜센터 솔루션 서버 웹 취약점 악용, 고객사 통화 전화번호·날짜 유출(동원F&B 5,168건 확인)",https://www.dailysecu.com/news/articleView.html?idxno=210573,데일리시큐,2026-12-29
+2026-12-28,2026-12,LG CNS(기술지원 시스템),I13,S5,T0,UNK,,"챗GPT 엔터프라이즈 등 기술지원 시스템 무단 접근, 고객사 직원 사번·이름 유출 가능성",https://www.dailysecu.com/news/articleView.html?idxno=210533,데일리시큐,2026-12-29
 2026-12-27,2026-12,오리온(상생협력포털),I05,S11,T0,M2,2440,"도용된 클라우드 권한으로 상생협력포털 침입, 협력사·대리점 신청자 주민번호·계좌 등 유출",https://www.dailysecu.com/news/articleView.html?idxno=210522,데일리시큐,2026-12-28
 2026-12-27,2026-12,지키다,I13,S11,T0,UNK,,"클라우드 운영 시스템 비인가 접근, 고객 이름·이메일·휴대전화 유출",https://www.dailysecu.com/news/articleView.html?idxno=210527,데일리시큐,2026-12-28
 2026-12-27,2026-12,토스(비바리퍼블리카),I01,S5,T2,M2,4507,"DLP 보안 솔루션 업체 해킹, 탈취 키로 사내 업무도구 접속해 임직원·제휴사 직원 정보 유출",https://www.dailysecu.com/news/articleView.html?idxno=210519,데일리시큐,2026-12-28
