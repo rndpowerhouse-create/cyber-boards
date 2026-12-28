@@ -70,6 +70,17 @@ dash.calc('reports_sum', { title: '해외 보고서 수록 현황', description:
     el.textContent = S.all ? '접기' : `나머지 ${Math.max(0, rest)}건 더 보기`;
     el.onclick = () => { S.all = !S.all; redraw(); };
   });
+  const site = (url) => { const p = new URL(url).hostname.split('.'); return p.slice(p.length > 2 && p[p.length - 2].length <= 3 ? -3 : -2).join('.'); };
+  // 유료 보고서는 제목·가격·링크만 보여 준다
+  dash.draw('rp-paid', (el) => {
+    const d = dash.data('reports_paid'); if (d.status !== 'ok') return el.replaceChildren();
+    el.replaceChildren(...d.data.map((r) => {
+      const tr = mk('tr'), td = mk('td');
+      if (BD.okUrl(r.url)) { const a = mk('a', '', site(r.url)); a.href = r.url; a.target = '_blank'; a.rel = 'noopener'; a.setAttribute('aria-label', r.title + ' 판매·소개 페이지'); td.appendChild(a); }
+      tr.append(mk('td', '', r.title), mk('td', '', r.price), td);
+      return tr;
+    }));
+  });
   document.querySelectorAll('#rp-kind').forEach((e) => e.addEventListener('change', () => set({ kind: e.value })));
   document.querySelectorAll('#rp-fmt').forEach((e) => e.addEventListener('change', () => set({ fmt: e.value })));
   document.querySelectorAll('#rp-q').forEach((e) => e.addEventListener('input', () => set({ q: e.value.trim().toLowerCase() })));
