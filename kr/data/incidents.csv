@@ -1,4 +1,10 @@
 date,month,org,industry,surface,trust,method,affected,note,source_url,source_name,added_at
+2026-12-29,2026-12,토스증권,I01,S1,T0,M4,,"외부 설문에 지급 대상자 명단 조회 기능 오연결, 거래처명·계좌번호(마스킹) 노출",https://www.boannews.com/news/articleView.html?idxno=148316,보안뉴스,2026-12-30
+2026-12-29,2026-12,오뚜기(매트릭스클라우드),I05,S5,T2,UNK,1621,"콜센터 위탁사 매트릭스클라우드 서버 해킹, 고객 전화번호·통화일시 유출",https://www.boannews.com/news/articleView.html?idxno=148320,보안뉴스,2026-12-30
+2026-12-29,2026-12,피망(네오위즈),I03,S11,T0,M2,,"클라우드 접근 키 악용 외부 침입, 저장소 파일 일부 전송·회원번호·CI·DI 유출",https://www.boannews.com/news/articleView.html?idxno=148333,보안뉴스,2026-12-30
+2026-12-29,2026-12,학술연구정보서비스(RISS·KERIS),I08,S1,T0,M3,,"홈페이지 악성코드 삽입, 회원정보·소셜 로그인 정보 유출",https://www.boannews.com/news/articleView.html?idxno=148324,보안뉴스,2026-12-30
+2026-12-29,2026-12,동대문엽기떡볶이(핫시즈너),I04,S1,T0,M3,,"웹 서버 파일 업로드 공격, 회원 주민번호·계좌 등 유출 가능성 조사 중",https://www.boannews.com/news/articleView.html?idxno=148325,보안뉴스,2026-12-30
+2026-12-29,2026-12,글로우픽 크롤링 추가 유출,I03,S1,T0,M1,83858,"프로필·API 접근통제 취약점 자동 수집, 기존 해킹과 별개로 8.4만 명 추가 유출",https://www.dailysecu.com/news/articleView.html?idxno=210590,데일리시큐,2026-12-30
 2026-12-28,2026-12,CU스쿨(BGF리테일),I04,S1,T0,UNK,48469,"점포 관리 앱 CU스쿨 서버 외부 침입, 점주·근무자 개인정보 유출",https://www.boannews.com/news/articleView.html?idxno=148285,보안뉴스,2026-12-29
 2026-12-28,2026-12,이랜드몰(이랜드월드),I04,S1,T0,UNK,,"고객 문의용 챗봇 시스템 비인가 접근, 고객 개인정보 조회 가능성",https://www.boannews.com/news/articleView.html?idxno=148286,보안뉴스,2026-12-29
 2026-12-28,2026-12,교보증권,I01,S1,T0,M1,992,"비로그인 조회 서비스 외부 IP 반복 접속, 고객·임직원 정보 유출",https://www.dailysecu.com/news/articleView.html?idxno=210565,데일리시큐,2026-12-29
@@ -25,6 +31,7 @@ date,month,org,industry,surface,trust,method,affected,note,source_url,source_nam
 2026-12-25,2026-12,케이에스넷(WEBEDI),I01,S3,T2,M1,3066,"WEBEDI 인증 취약점 악용, 가맹점 고객 카드번호·유효기간 3,066건 유출",https://www.nbntv.co.kr/news/articleView.html?idxno=4029734,내외경제TV,2026-12-27
 2026-12-25,2026-12,하이로컬,I07,UNK,T0,UNK,,"외부 무단 접근으로 백업 파일 다운로드, 회원·트레이너 지원자 정보·페이팔 계정",https://www.nbntv.co.kr/news/articleView.html?idxno=4029729,내외경제TV,2026-12-27
 2026-12-25,2026-12,한국수산회(수산식품 수출지원 플랫폼),I08,S1,T0,UNK,,"서버 침입 정황 발견, 이용자 이름·휴대전화·이메일 유출 의심, 조사 중",https://www.dailysecu.com/news/articleView.html?idxno=210537,데일리시큐,2026-12-28
+2026-12-25,2026-12,메디스태프,I06,S1,T0,M3,64984,"[소급] 의료인 커뮤니티 시스템 취약점으로 회원 계정 접근, 이름·휴대폰(암호화) 유출",https://www.boannews.com/news/articleView.html?idxno=148318,보안뉴스,2026-12-30
 2026-12-24,2026-12,더화이트커뮤니케이션,I13,S4,T2,UNK,,"AI 고객상담 SaaS 개발용 PC 침입 후 운영시스템·클라우드 접근, 상담원 계정 유출",https://www.globale.co.kr/news/articleView.html?idxno=42463,글로벌이코노믹,2026-12-25
 2026-12-24,2026-12,은행연합회,I01,S3,T0,UNK,59000,"대출모집인 조회 시스템 해킹, 약 5만9천 명 주민번호·연락처·주소 유출",https://www.dailysecu.com/news/articleView.html?idxno=210473,데일리시큐,2026-12-25
 2026-12-24,2026-12,커리어넷,I03,UNK,T0,UNK,,채용 플랫폼 회원정보·이력서·AI 역량검사 결과 유출 공식 확인,https://www.dailysecu.com/news/articleView.html?idxno=210494,데일리시큐,2026-12-25
@@ -123,7 +130,7 @@ date,month,org,industry,surface,trust,method,affected,note,source_url,source_nam
 2026-12-16,2026-12,장로회신학대학교(자이닉스 CMS),I07,S5,T2,M3,,"[소급] e강의실 콘텐츠관리시스템(자이닉스) 취약점으로 DB 복사, ID·이름·이메일",https://www.dailysecu.com/news/articleView.html?idxno=210354,데일리시큐,2026-12-19
 2026-12-15,2026-12,POOM(아트박스),I04,S1,T0,M3,46000,"디자인몰 WAF 필터 우회 접근, 회원 ID·이름·연락처·이메일",https://www.yonhapnewstv.co.kr/news/AKR20261215092318T0f,연합뉴스TV,2026-12-15
 2026-12-15,2026-12,인천국제공항보안,I09,UNK,T0,M5,4000,"인사·급여 ERP 서버 랜섬웨어, 임직원 주민번호·급여 유출 가능성",https://news.jtbc.co.kr/article/NB12333137,JTBC,2026-12-15
-2026-12-15,2026-12,법무부 하이코리아,I08,S1,T0,UNK,,"[소급] 하이코리아 외부 불법 접근, 외국인 여권번호·체류만료일 등 유출 가능",https://www.globale.co.kr/news/articleView.html?idxno=42442,글로벌이코노믹,2026-12-25
+2026-12-15,2026-12,법무부 하이코리아,I08,S1,T0,UNK,398000,"[소급] 하이코리아 외부 불법 접근, 외국인 여권번호·체류만료일 등 유출 가능 / 12.29 법무부 잠정 집계: K-ETA 1.2만·비자포털 35.2만·하이코리아 3.4만, 합계 약 39.8만 건(추정)",https://www.globale.co.kr/news/articleView.html?idxno=42442,글로벌이코노믹,2026-12-25
 2026-12-14,2026-12,법무부 전자여행허가(K-ETA),I08,S1,T0,M3,12000,"K-ETA 홈페이지 보안 취약점 공격, 외국인 신청정보 유출",https://www.news1.kr/society/court-prosecution/6386598,뉴스1,2026-12-14
 2026-12-14,2026-12,한미약품그룹(한미약품·한미사이언스),I06,UNK,T0,UNK,,"비정상 시스템 호출로 문서 유출, 주민번호·의사 면허번호 등",https://news.einfomax.co.kr/news/articleView.html?idxno=4449494,연합인포맥스,2026-12-14
 2026-12-14,2026-12,엠로클라우드,I13,S1,T2,M1,,"구매 SaaS 포털 악성 가입·접근, 협력 공급사 정보 유출 의심",https://www.boannews.com/news/articleView.html?idxno=147994,보안뉴스,2026-12-14
