@@ -1,4 +1,8 @@
 date,month,org,industry,surface,trust,method,affected,note,source_url,source_name,added_at
+2026-12-30,2026-12,팬딩,I03,S1,T0,UNK,,"크리에이터 닉네임·거래액, 일부 이메일·암호화 비밀번호 유출(12.22 침입)",https://www.nbntv.co.kr/news/articleView.html?idxno=4029924,내외경제TV,2026-12-31
+2026-12-30,2026-12,아이엔지스토리(픽코),I03,S1,T0,UNK,,"회원번호·이용 매장, 일부 이름·휴대전화 뒤 8자리 유출(12.26 침입)",https://www.nbntv.co.kr/news/articleView.html?idxno=4029979,내외경제TV,2026-12-31
+2026-12-30,2026-12,렛유인,I07,S1,T0,M1,,"취업교육 플랫폼 회원관리 기능 접근통제 미흡, 이름·아이디·휴대전화 유출",https://www.dailysecu.com/news/articleView.html?idxno=210611,데일리시큐,2026-12-31
+2026-12-30,2026-12,에스앤이컴퍼니(비굿),I03,S6,T0,UNK,,"B2B 농산물 플랫폼 자료 저장소 무단 접근, 거래처 계좌·통장 사본 유출 가능",https://www.nbntv.co.kr/news/articleView.html?idxno=4029981,내외경제TV,2026-12-31
 2026-12-29,2026-12,토스증권,I01,S1,T0,M4,,"외부 설문에 지급 대상자 명단 조회 기능 오연결, 거래처명·계좌번호(마스킹) 노출",https://www.boannews.com/news/articleView.html?idxno=148316,보안뉴스,2026-12-30
 2026-12-29,2026-12,오뚜기(매트릭스클라우드),I05,S5,T2,UNK,1621,"콜센터 위탁사 매트릭스클라우드 서버 해킹, 고객 전화번호·통화일시 유출",https://www.boannews.com/news/articleView.html?idxno=148320,보안뉴스,2026-12-30
 2026-12-29,2026-12,피망(네오위즈),I03,S11,T0,M2,,"클라우드 접근 키 악용 외부 침입, 저장소 파일 일부 전송·회원번호·CI·DI 유출",https://www.boannews.com/news/articleView.html?idxno=148333,보안뉴스,2026-12-30
@@ -14,6 +18,7 @@ date,month,org,industry,surface,trust,method,affected,note,source_url,source_nam
 2026-12-29,2026-12,팔도(매트릭스클라우드),I05,S5,T2,M3,225,"콜센터 위탁사 매트릭스클라우드 서버 해킹, 고객 전화번호 유출",https://www.news1.kr/industry/distribution/6401975#팔도,뉴스1,2026-12-30
 2026-12-29,2026-12,삼양사(매트릭스클라우드),I05,S5,T2,M3,,"콜센터 위탁사 매트릭스클라우드 서버 해킹, 고객 전화번호 유출",https://www.fnnews.com/news/202612291727463593,파이낸셜뉴스,2026-12-30
 2026-12-29,2026-12,서울대학교,I07,S7,T0,M4,1974,전 객원교수가 학생 명단 파일을 깃허브 공개 저장소에 올려 약 23개월 노출,https://koreaherald.com/article/10982674,코리아헤럴드,2026-12-30
+2026-12-29,2026-12,골마켓,I03,S1,T0,UNK,,"골프 플랫폼 해킹, 아이디·암호화 비밀번호·이메일·휴대전화 유출",https://www.dailysecu.com/news/articleView.html?idxno=210603,데일리시큐,2026-12-31
 2026-12-28,2026-12,CU스쿨(BGF리테일),I04,S1,T0,UNK,48469,"점포 관리 앱 CU스쿨 서버 외부 침입, 점주·근무자 개인정보 유출",https://www.boannews.com/news/articleView.html?idxno=148285,보안뉴스,2026-12-29
 2026-12-28,2026-12,이랜드몰(이랜드월드),I04,S1,T0,UNK,,"고객 문의용 챗봇 시스템 비인가 접근, 고객 개인정보 조회 가능성",https://www.boannews.com/news/articleView.html?idxno=148286,보안뉴스,2026-12-29
 2026-12-28,2026-12,교보증권,I01,S1,T0,M1,992,"비로그인 조회 서비스 외부 IP 반복 접속, 고객·임직원 정보 유출",https://www.dailysecu.com/news/articleView.html?idxno=210565,데일리시큐,2026-12-29
