@@ -1,4 +1,12 @@
 date,month,org,industry,surface,trust,method,affected,note,source_url,source_name,added_at
+2026-12-31,2026-12,국민체육진흥공단,I08,UNK,T0,UNK,,"침해사고로 강사료·체육장학금 지급 정보 유출, 암호화 주민번호·선수등록번호 포함",https://www.nbntv.co.kr/news/articleView.html?idxno=4030060,내외경제TV,2027-01-01
+2026-12-31,2026-12,경기도(장애인기회소득),I08,S1,T1,UNK,,"운영 용역업체 클라우드 비정상 접속, 장애 유형·계좌·통장 사본·상담 내용 유출",https://www.nbntv.co.kr/news/articleView.html?idxno=4030069,내외경제TV,2027-01-01
+2026-12-31,2026-12,액토즈소프트(파이널판타지14),I03,S5,T1,UNK,,"메일 발송 위탁사 처음소프트 침입, 이메일·계정 ID 유출 여부 조사 중",https://www.nbntv.co.kr/news/articleView.html?idxno=4030066,내외경제TV,2027-01-01
+2026-12-31,2026-12,유니컴즈(모빙),I02,S1,T0,UNK,291,"알뜰폰 회원 비밀번호 일괄 변경, 유심 주문정보 319건(291명) 유출",https://www.nbntv.co.kr/news/articleView.html?idxno=4030048,내외경제TV,2027-01-01
+2026-12-31,2026-12,KFC코리아,I04,S4,T0,M2,,"그룹웨어 계정 도용, 임직원 급여·계좌번호·주민번호 일부와 협력사 정보 유출",https://www.dailysecu.com/news/articleView.html?idxno=210636,데일리시큐,2027-01-01
+2026-12-31,2026-12,한국MSD,I06,S1,T2,M3,,"임상 플랫폼 주디(AG MedNet) 구형 서버 취약점, 이름·연락처·해시 비밀번호 유출",https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150294.html,뉴데일리,2027-01-01
+2026-12-31,2026-12,볼보자동차코리아,I05,S3,T0,UNK,,"딜러관리시스템 비인가 접근, 고객 이름·전화번호·생년월일 유출 여부 조사 중",https://www.ddaily.co.kr/page/view/2026123120354937613,디지털데일리,2027-01-01
+2026-12-31,2026-12,소노인터내셔널,I09,S1,T0,M4,,"내부 권한 설정 오류로 투숙일·회원번호·이름·차량번호 노출, 실제 열람 조사 중",https://www.boannews.com/news/articleView.html?idxno=148382,보안뉴스,2027-01-01
 2026-12-30,2026-12,팬딩,I03,S1,T0,UNK,,"크리에이터 닉네임·거래액, 일부 이메일·암호화 비밀번호 유출(12.22 침입)",https://www.nbntv.co.kr/news/articleView.html?idxno=4029924,내외경제TV,2026-12-31
 2026-12-30,2026-12,아이엔지스토리(픽코),I03,S1,T0,UNK,,"회원번호·이용 매장, 일부 이름·휴대전화 뒤 8자리 유출(12.26 침입)",https://www.nbntv.co.kr/news/articleView.html?idxno=4029979,내외경제TV,2026-12-31
 2026-12-30,2026-12,렛유인,I07,S1,T0,M1,,"취업교육 플랫폼 회원관리 기능 접근통제 미흡, 이름·아이디·휴대전화 유출",https://www.dailysecu.com/news/articleView.html?idxno=210611,데일리시큐,2026-12-31
@@ -20,6 +28,8 @@ date,month,org,industry,surface,trust,method,affected,note,source_url,source_nam
 2026-12-29,2026-12,삼양사(매트릭스클라우드),I05,S5,T2,M3,,"콜센터 위탁사 매트릭스클라우드 서버 해킹, 고객 전화번호 유출",https://www.fnnews.com/news/202612291727463593,파이낸셜뉴스,2026-12-30
 2026-12-29,2026-12,서울대학교,I07,S7,T0,M4,1974,전 객원교수가 학생 명단 파일을 깃허브 공개 저장소에 올려 약 23개월 노출,https://koreaherald.com/article/10982674,코리아헤럴드,2026-12-30
 2026-12-29,2026-12,골마켓,I03,S1,T0,UNK,,"골프 플랫폼 해킹, 아이디·암호화 비밀번호·이메일·휴대전화 유출",https://www.dailysecu.com/news/articleView.html?idxno=210603,데일리시큐,2026-12-31
+2026-12-29,2026-12,LG AI연구원,I13,S5,T1,UNK,,LG CNS 기술지원 시스템 침해로 전·현직 임직원 주민번호·급여·건강정보 유출,https://www.dailysecu.com/news/articleView.html?idxno=210634,데일리시큐,2027-01-01
+2026-12-29,2026-12,에이클런,I13,S3,T0,UNK,,"구글 클라우드 총판 파트너 포털 침입, 담당자 이름·이메일·전화번호 유출",https://www.dailysecu.com/news/articleView.html?idxno=210635,데일리시큐,2027-01-01
 2026-12-28,2026-12,CU스쿨(BGF리테일),I04,S1,T0,UNK,48469,"점포 관리 앱 CU스쿨 서버 외부 침입, 점주·근무자 개인정보 유출",https://www.boannews.com/news/articleView.html?idxno=148285,보안뉴스,2026-12-29
 2026-12-28,2026-12,이랜드몰(이랜드월드),I04,S1,T0,UNK,,"고객 문의용 챗봇 시스템 비인가 접근, 고객 개인정보 조회 가능성",https://www.boannews.com/news/articleView.html?idxno=148286,보안뉴스,2026-12-29
 2026-12-28,2026-12,교보증권,I01,S1,T0,M1,992,"비로그인 조회 서비스 외부 IP 반복 접속, 고객·임직원 정보 유출",https://www.dailysecu.com/news/articleView.html?idxno=210565,데일리시큐,2026-12-29
@@ -72,6 +82,7 @@ date,month,org,industry,surface,trust,method,affected,note,source_url,source_nam
 2026-12-23,2026-12,리벨리온,I05,UNK,T0,M2,,"탈취한 인증정보로 일부 시스템 무단 접근, 이용자 ID·이름·비밀번호 해시 유출",https://www.globale.co.kr/news/articleView.html?idxno=42454,글로벌이코노믹,2026-12-25
 2026-12-23,2026-12,왓챠,I03,S1,T0,M1,694,"선물하기 조회 취약점·TV 로그인 코드 대입, 회원 694명 선물 내역 유출",https://www.ddaily.co.kr/page/view/2026122410364901185,디지털데일리,2026-12-26
 2026-12-23,2026-12,국제성모병원,I06,S5,T2,UNK,,"[소급] 결제 위탁사 한국신용카드결제 해킹 여파, 결제 고객 환자번호 유출",https://www.dailysecu.com/news/articleView.html?idxno=210486,데일리시큐,2026-12-27
+2026-12-23,2026-12,썬 클래식(웹젠),I03,S1,T0,UNK,,"[소급] 글로벌 게임 비인가 접근, 일부 이용자 아이디·이메일 유출(12.28 확인 공지)",https://www.dailysecu.com/news/articleView.html?idxno=210623,데일리시큐,2027-01-01
 2026-12-22,2026-12,호스팅케이알(메가존),I13,S1,T2,UNK,,도메인 소유자 변경 신청 고객 이름·이메일·도메인 유출,https://www.dailysecu.com/news/articleView.html?idxno=210411,데일리시큐,2026-12-22
 2026-12-22,2026-12,마캉스(뷰리드),I03,S2,T0,M1,,"서버 로그 조회 기능 접근통제 우회, 회원 전화번호·이메일 담긴 로그 유출",https://www.nbntv.co.kr/news/articleView.html?idxno=4029472,내외경제TV,2026-12-23
 2026-12-22,2026-12,오메가 온라인 스토어(스와치그룹코리아),I04,S1,T0,UNK,,"제3자 무단 접근, 2017~21년 주문 고객 이름·연락처·구매금액 유출",https://www.fnnews.com/news/202612222226260306,파이낸셜뉴스,2026-12-24
