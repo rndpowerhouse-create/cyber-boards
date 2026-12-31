@@ -1,20 +1,27 @@
 /* 해외 사이버 위기 보고서 카드: datasets/reports(reports.csv) → 월·발행처·종류·형식·검색으로 걸러 보는 목록 */
-dash.calc('reports_sum', { title: '해외 보고서 수록 현황', description: '2026년에 해외에서 발행된 공개 사고 분석 보고서 수와 발행처별 건수, 최근 추가일', inputs: ['reports'], fn: (reports) => {
+dash.calc('reports_sum', { title: '해외 보고서 수록 현황', description: '2026년 이후 해외에서 발행된 공개 사고 분석 보고서 수와 발행처별 건수, 최근 추가일', inputs: ['reports'], fn: (reports) => {
   const n = (g) => reports.filter((r) => r.group === g).length;
   return [{ total: reports.length, us_n: n('us'), sec_n: n('sec'), gov_n: n('gov'), org_n: n('org'), last_added: reports.map((r) => r.added_at || '').sort().pop() || '' }];
 } });
 (function () {
-  const BD = window.BD, PAGE = 10, YEAR = '2026';
+  const BD = window.BD, PAGE = 10;
   const GROUP = { us: '미국 정부기관', sec: '사이버보안기업', gov: '각국 정부·국제기구', org: '사고 당사 기업' };
   const KIND = { case: '개별 사고 분석', campaign: '공격 조직·캠페인 분석', trend: '정기 동향' };
-  const S = { group: '', month: '', kind: '', fmt: '', q: '', all: false };
+  const S = { group: '', year: '', month: '', kind: '', fmt: '', q: '', all: false };
   const mk = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
-  const PARTS = ['rp-months', 'rp-groups', 'rp-count', 'rp-list', 'rp-more'];
+  const PARTS = ['rp-year', 'rp-months', 'rp-groups', 'rp-count', 'rp-list', 'rp-more'];
   const redraw = () => PARTS.forEach((p) => dash.draw(p));
   const set = (patch) => { Object.assign(S, { all: false }, patch); redraw(); };
   const month = (r) => String(r.published).slice(0, 7);
+  // 막대 12개: 연도를 고르면 그 해 1~12월, 전체면 가장 최근 발행 월까지의 12개월
+  const months = () => {
+    const d = dash.data('reports'), last = d.status === 'ok' ? d.data.map(month).sort().pop() : '';
+    const end = S.year ? Number(S.year) * 12 + 11 : last ? Number(last.slice(0, 4)) * 12 + Number(last.slice(5)) - 1 : 0;
+    return end ? Array.from({ length: 12 }, (_, i) => { const m = end - 11 + i; return Math.floor(m / 12) + '-' + String(m % 12 + 1).padStart(2, '0'); }) : [];
+  };
   // skip: 막대·칩이 자기 자신의 필터를 뺀 건수를 보여 주도록 제외할 조건
   const hit = (r, skip) => (skip === 'group' || !S.group || r.group === S.group)
+    && (!S.year || month(r).slice(0, 4) === S.year)
     && (skip === 'month' || !S.month || month(r) === S.month)
     && (!S.kind || r.kind === S.kind)
     && (!S.fmt || (S.fmt === 'pdf') === !!r.url_pdf)
@@ -33,9 +40,14 @@ dash.calc('reports_sum', { title: '해외 보고서 수록 현황', description:
   };
   dash.draw('rp-months', (el) => {
     const l = rows('month'); if (!l) return el.replaceChildren();
-    const ms = Array.from({ length: 12 }, (_, i) => { const v = YEAR + '-' + String(i + 1).padStart(2, '0'); return { v, n: l.filter((r) => month(r) === v).length }; });
+    const ms = months().map((v) => ({ v, n: l.filter((r) => month(r) === v).length })), split = ms.length && ms[0].v.slice(0, 4) !== ms[11].v.slice(0, 4);
     const max = Math.max(1, ...ms.map((m) => m.n));
-    buttons(el, ms.map((m, i) => { const bar = mk('i'); bar.style.background = dash.colors[0]; bar.style.height = Math.round(m.n / max * 38) + 'px'; return { v: m.v, on: S.month === m.v, label: `${i + 1}월 ${m.n}건`, kids: [mk('b', '', m.n || ''), bar, `${i + 1}월`] }; }), (v) => set({ month: S.month === v ? '' : v }));
+    buttons(el, ms.map((m, i) => { const y = m.v.slice(0, 4), n = Number(m.v.slice(5)); const bar = mk('i'); bar.style.background = dash.colors[0]; bar.style.height = Math.round(m.n / max * 38) + 'px'; return { v: m.v, on: S.month === m.v, label: `${y}년 ${n}월 ${m.n}건`, kids: [mk('b', '', m.n || ''), bar, split && (i === 0 || n === 1) ? `${y.slice(2)}.${n}` : `${n}월`] }; }), (v) => set({ month: S.month === v ? '' : v }));
+  });
+  dash.draw('rp-year', (el) => {
+    const d = dash.data('reports'), years = d.status === 'ok' ? Array.from(new Set(d.data.map((r) => month(r).slice(0, 4)))).sort().reverse() : [];
+    el.replaceChildren(new Option('전체 연도', ''), ...years.map((y) => new Option(y + '년', y)));
+    el.value = S.year; el.onchange = () => set({ year: el.value, month: '' });
   });
   dash.draw('rp-groups', (el) => {
     const l = rows('group'); if (!l) return el.replaceChildren();
