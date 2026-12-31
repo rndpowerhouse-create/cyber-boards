@@ -3,10 +3,11 @@ date,month,org,industry,surface,trust,method,affected,note,source_url,source_nam
 2026-12-30,2026-12,아이엔지스토리(픽코),I03,S1,T0,UNK,,"회원번호·이용 매장, 일부 이름·휴대전화 뒤 8자리 유출(12.26 침입)",https://www.nbntv.co.kr/news/articleView.html?idxno=4029979,내외경제TV,2026-12-31
 2026-12-30,2026-12,렛유인,I07,S1,T0,M1,,"취업교육 플랫폼 회원관리 기능 접근통제 미흡, 이름·아이디·휴대전화 유출",https://www.dailysecu.com/news/articleView.html?idxno=210611,데일리시큐,2026-12-31
 2026-12-30,2026-12,에스앤이컴퍼니(비굿),I03,S6,T0,UNK,,"B2B 농산물 플랫폼 자료 저장소 무단 접근, 거래처 계좌·통장 사본 유출 가능",https://www.nbntv.co.kr/news/articleView.html?idxno=4029981,내외경제TV,2026-12-31
+2026-12-30,2026-12,세아그룹(시큐센터·브이엔티지),I05,S7,T0,M2,,"개발서버 인증정보 재사용으로 그룹 보안포털 관리자 권한 탈취, 임직원·퇴직자 정보 유출",https://www.dailysecu.com/news/articleView.html?idxno=210633,데일리시큐,2027-01-01
 2026-12-29,2026-12,토스증권,I01,S1,T0,M4,,"외부 설문에 지급 대상자 명단 조회 기능 오연결, 거래처명·계좌번호(마스킹) 노출",https://www.boannews.com/news/articleView.html?idxno=148316,보안뉴스,2026-12-30
 2026-12-29,2026-12,오뚜기(매트릭스클라우드),I05,S5,T2,UNK,1621,"콜센터 위탁사 매트릭스클라우드 서버 해킹, 고객 전화번호·통화일시 유출",https://www.boannews.com/news/articleView.html?idxno=148320,보안뉴스,2026-12-30
 2026-12-29,2026-12,피망(네오위즈),I03,S11,T0,M2,,"클라우드 접근 키 악용 외부 침입, 저장소 파일 일부 전송·회원번호·CI·DI 유출",https://www.boannews.com/news/articleView.html?idxno=148333,보안뉴스,2026-12-30
-2026-12-29,2026-12,학술연구정보서비스(RISS·KERIS),I08,S1,T0,M3,,"홈페이지 악성코드 삽입, 회원정보·소셜 로그인 정보 유출",https://www.boannews.com/news/articleView.html?idxno=148324,보안뉴스,2026-12-30
+2026-12-29,2026-12,학술연구정보서비스(RISS·KERIS),I08,S1,T0,M3,550000,"홈페이지 악성코드 삽입, 회원정보·소셜 로그인 정보 유출 / 회원 약 55만 명(노컷뉴스 12.29)",https://www.boannews.com/news/articleView.html?idxno=148324,보안뉴스,2026-12-30
 2026-12-29,2026-12,동대문엽기떡볶이(핫시즈너),I04,S1,T0,M3,,"웹 서버 파일 업로드 공격, 회원 주민번호·계좌 등 유출 가능성 조사 중",https://www.boannews.com/news/articleView.html?idxno=148325,보안뉴스,2026-12-30
 2026-12-29,2026-12,글로우픽 크롤링 추가 유출,I03,S1,T0,M1,83858,"프로필·API 접근통제 취약점 자동 수집, 기존 해킹과 별개로 8.4만 명 추가 유출",https://www.dailysecu.com/news/articleView.html?idxno=210590,데일리시큐,2026-12-30
 2026-12-29,2026-12,KG스틸,I05,S3,T0,UNK,,"전자구매 등 3개 시스템 외부 침입, 거래처 주민번호·계좌번호·비밀번호 유출",https://www.nbntv.co.kr/news/articleView.html?idxno=4029900,내외경제TV,2026-12-30
@@ -175,6 +176,7 @@ date,month,org,industry,surface,trust,method,affected,note,source_url,source_nam
 2026-12-10,2026-12,숭실대학교,I07,S11,T3,UNK,31718,"이용 클라우드 인프라 공격으로 학사 서버 데이터 반출, 이름·학번·연락처",https://www.nbntv.co.kr/news/articleView.html?idxno=4028776,내외경제TV,2026-12-10
 2026-12-10,2026-12,관악경찰서,I08,UNK,T0,M6,,수사관이 사기 피의자에게 계좌 거래내역 원본 전달 의혹,https://www.news1.kr/society/incident-accident/6383222,뉴스1,2026-12-10
 2026-12-10,2026-12,탈잉,I07,S6,T2,UNK,101,[소급] 분석 SaaS 믹스패널 침해로 회원 이름·연락처·이메일 유출,https://www.dailysecu.com/news/articleView.html?idxno=210375,데일리시큐,2026-12-22
+2026-12-10,2026-12,이수시스템,I13,S5,T2,UNK,,"[소급] 채용 솔루션 해킹, 에코프로·HMM 등 고객사 지원자 첨부파일명 속 개인정보 유출",https://ceoscoredaily.com/page/view/2026120909050915633,CEO스코어데일리,2027-01-01
 2026-12-09,2026-12,현대엘리베이터,I05,S4,T0,M2,,"직원 계정 탈취로 전산망 침입, 거래처·임직원 정보 유출",https://www.ceojhn.com/news/articleView.html?idxno=11370,CEO저널,2026-12-10
 2026-12-09,2026-12,서울과학기술대,I07,S4,T0,UNK,996,교직원용 시스템 해킹으로 학생 996명 정보 유출,https://news.tf.co.kr/read/life/2399125.htm,더팩트,2026-12-10
 2026-12-09,2026-12,링크(LYNK),I03,UNK,T0,M3,,해킹으로 가맹점 정보와 회원 결제·방문 정보 유출,https://www.dailysecu.com/news/articleView.html?idxno=210096,데일리시큐,2026-12-10
@@ -279,7 +281,7 @@ date,month,org,industry,surface,trust,method,affected,note,source_url,source_nam
 2026-11-12,2026-11,경일대학교,I07,S4,T0,UNK,3056,전자문서,,iinfo 사고 일지(기존 수집) · 규모 leakdex,2026-12-09
 2026-11-12,2026-11,삼양그룹,I05,UNK,T0,UNK,149767,,https://www.sankyungtoday.com/news/articleView.html?idxno=64198,산경투데이,2026-12-09
 2026-11-11,2026-11,모두의 창업,I08,UNK,T1,UNK,,AI 공급기업,,iinfo 사고 일지(기존 수집),2026-12-09
-2026-11-10,2026-11,노란우산,I08,S1,T0,M3,362000,,https://news.mtn.co.kr/article/2026111416393615682,머니투데이방송,2026-12-09
+2026-11-10,2026-11,노란우산,I08,S1,T0,M3,362000, / 12.30 추가 공지: 정밀검사에서 주민번호·여권·운전면허번호·건강 상담내역까지 유출 확인,https://news.mtn.co.kr/article/2026111416393615682,머니투데이방송,2026-12-09
 2026-11-10,2026-11,KB캐피탈,I01,S4,T0,M2,1811,,,iinfo 사고 일지(기존 수집) · 규모 leakdex,2026-12-09
 2026-11-10,2026-11,조달청,I08,UNK,T0,M6,189,생성형AI 업로드,,iinfo 사고 일지(기존 수집) · 규모 leakdex,2026-12-09
 2026-11-10,2026-11,서브원,I04,S4,T0,UNK,,MRO 경영지원,,iinfo 사고 일지(기존 수집),2026-12-09
