@@ -7,6 +7,10 @@ date,month,org,industry,surface,trust,method,affected,note,source_url,source_nam
 2026-12-31,2026-12,한국MSD,I06,S1,T2,M3,,"임상 플랫폼 주디(AG MedNet) 구형 서버 취약점, 이름·연락처·해시 비밀번호 유출",https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150294.html,뉴데일리,2027-01-01
 2026-12-31,2026-12,볼보자동차코리아,I05,S3,T0,UNK,,"딜러관리시스템 비인가 접근, 고객 이름·전화번호·생년월일 유출 여부 조사 중",https://www.ddaily.co.kr/page/view/2026123120354937613,디지털데일리,2027-01-01
 2026-12-31,2026-12,소노인터내셔널,I09,S1,T0,M4,,"내부 권한 설정 오류로 투숙일·회원번호·이름·차량번호 노출, 실제 열람 조사 중",https://www.boannews.com/news/articleView.html?idxno=148382,보안뉴스,2027-01-01
+2026-12-31,2026-12,hy 전자서명 시스템,I04,S4,T0,UNK,24000,"전자서명 시스템 비정상 접근(11.14~15), 임직원·프레시매니저 정보 유출",https://www.dailysecu.com/news/articleView.html?idxno=210648,데일리시큐,2027-01-02
+2026-12-31,2026-12,연세대 미래캠퍼스,I07,S1,T0,UNK,,"교내 홈페이지 불법 접근, 주민번호·학적정보 등 구성원 정보 유출",https://www.dailysecu.com/news/articleView.html?idxno=210651,데일리시큐,2027-01-02
+2026-12-31,2026-12,서울대 구글메일(에쓰비씨테크놀러지),I07,S5,T1,UNK,,메일 유지보수 업체 침해로 이용자 이름·이메일·소속 목록 유출,https://www.dailysecu.com/news/articleView.html?idxno=210646,데일리시큐,2027-01-02
+2026-12-31,2026-12,비단(비단골드),I03,S1,T0,UNK,,"디지털 상품거래 플랫폼 외부 해킹, 계좌·자산정보 유출 가능성 조사 중",https://www.dailysecu.com/news/articleView.html?idxno=210653,데일리시큐,2027-01-02
 2026-12-30,2026-12,팬딩,I03,S1,T0,UNK,,"크리에이터 닉네임·거래액, 일부 이메일·암호화 비밀번호 유출(12.22 침입)",https://www.nbntv.co.kr/news/articleView.html?idxno=4029924,내외경제TV,2026-12-31
 2026-12-30,2026-12,아이엔지스토리(픽코),I03,S1,T0,UNK,,"회원번호·이용 매장, 일부 이름·휴대전화 뒤 8자리 유출(12.26 침입)",https://www.nbntv.co.kr/news/articleView.html?idxno=4029979,내외경제TV,2026-12-31
 2026-12-30,2026-12,렛유인,I07,S1,T0,M1,,"취업교육 플랫폼 회원관리 기능 접근통제 미흡, 이름·아이디·휴대전화 유출",https://www.dailysecu.com/news/articleView.html?idxno=210611,데일리시큐,2026-12-31
@@ -30,6 +34,7 @@ date,month,org,industry,surface,trust,method,affected,note,source_url,source_nam
 2026-12-29,2026-12,골마켓,I03,S1,T0,UNK,,"골프 플랫폼 해킹, 아이디·암호화 비밀번호·이메일·휴대전화 유출",https://www.dailysecu.com/news/articleView.html?idxno=210603,데일리시큐,2026-12-31
 2026-12-29,2026-12,LG AI연구원,I13,S5,T1,UNK,,LG CNS 기술지원 시스템 침해로 전·현직 임직원 주민번호·급여·건강정보 유출,https://www.dailysecu.com/news/articleView.html?idxno=210634,데일리시큐,2027-01-01
 2026-12-29,2026-12,에이클런,I13,S3,T0,UNK,,"구글 클라우드 총판 파트너 포털 침입, 담당자 이름·이메일·전화번호 유출",https://www.dailysecu.com/news/articleView.html?idxno=210635,데일리시큐,2027-01-01
+2026-12-29,2026-12,에이피알(메디큐브 등 공식몰),I04,S5,T2,M2,,"[소급] 외부 상담서비스 연동 인증정보 유출, 6개 브랜드몰 고객정보 유출 가능성",https://mobile.newsis.com/view/NISX20261229_0003928204,뉴시스,2027-01-02
 2026-12-28,2026-12,CU스쿨(BGF리테일),I04,S1,T0,UNK,48469,"점포 관리 앱 CU스쿨 서버 외부 침입, 점주·근무자 개인정보 유출",https://www.boannews.com/news/articleView.html?idxno=148285,보안뉴스,2026-12-29
 2026-12-28,2026-12,이랜드몰(이랜드월드),I04,S1,T0,UNK,,"고객 문의용 챗봇 시스템 비인가 접근, 고객 개인정보 조회 가능성",https://www.boannews.com/news/articleView.html?idxno=148286,보안뉴스,2026-12-29
 2026-12-28,2026-12,교보증권,I01,S1,T0,M1,992,"비로그인 조회 서비스 외부 IP 반복 접속, 고객·임직원 정보 유출",https://www.dailysecu.com/news/articleView.html?idxno=210565,데일리시큐,2026-12-29
@@ -73,7 +78,7 @@ date,month,org,industry,surface,trust,method,affected,note,source_url,source_nam
 2026-12-24,2026-12,삼환기업,I11,UNK,T0,M5,,"랜섬웨어로 사내 서버 마비, 임직원·수분양자·협력사 정보 유출 의심",https://www.nbntv.co.kr/news/articleView.html?idxno=4029684,내외경제TV,2026-12-27
 2026-12-24,2026-12,티맥스티베로,I13,S5,T0,UNK,,"업무 시스템 GTIMS 비인가 DB 조회, 이름·연락처·암호화 비밀번호 유출 가능 / 관계사 티맥스소프트도 유출 가능성 공지(12.27)",https://www.nbntv.co.kr/news/articleView.html?idxno=4029720,내외경제TV,2026-12-27
 2026-12-24,2026-12,플릿튠,I12,S2,T0,UNK,,조회 기능 비정상 호출로 문의 고객 이름·연락처·회사명 등 유출 / 고객사 푸드케어(클레) 배송지·공동현관 출입정보도 유출(12.27),https://www.cnbnews.com/news/articleView.html?idxno=1030339,CNB뉴스,2026-12-27
-2026-12-24,2026-12,웅진(SAP B1 Help),I13,S1,T2,UNK,,"ERP 고객지원 서버 악성코드 감염, 이름·휴대전화·이메일 유출 가능성",https://www.nbntv.co.kr/news/articleView.html?idxno=4029728,내외경제TV,2026-12-27
+2026-12-24,2026-12,웅진(SAP B1 Help),I13,S1,T2,UNK,,"ERP 고객지원 서버 악성코드 감염, 이름·휴대전화·이메일 유출 가능성 / 12.31 추가 공지: 임직원 계정 비밀번호도 유출",https://www.nbntv.co.kr/news/articleView.html?idxno=4029728,내외경제TV,2026-12-27
 2026-12-24,2026-12,디케이테크인,I13,S5,T2,UNK,,"스마트민원행정 데모·마을방송 관리자 시스템 불법 접근, 연락처·비밀번호 유출",https://www.dailysecu.com/news/articleView.html?idxno=210500,데일리시큐,2026-12-27
 2026-12-24,2026-12,중원대학교,I07,S5,T0,UNK,,"학사 DB 외부 조회 흔적, 주민번호·계좌·비밀번호·보호자 정보 유출 추정",https://www.boannews.com/news/articleView.html?idxno=148246,보안뉴스,2026-12-27
 2026-12-23,2026-12,한국신용카드결제(KOCES),I01,S5,T2,M2,,"가맹점용 스마트RPA 무단 접근, 고객 이름·카드번호·휴대전화번호 유출",https://www.newspim.com/news/view/20261223001286,뉴스핌,2026-12-24
